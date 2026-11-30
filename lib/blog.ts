@@ -1713,12 +1713,12 @@ const relatedReadingBySlug: Record<
     fr: [
       { label: "Création de site internet à Montbéliard", href: "/creation-site-internet-montbeliard" },
       { label: "Création de site vitrine professionnel", href: "/creation-site-vitrine" },
-      { label: "Applications & outils métier sur mesure", href: "/applications-metier-montbeliard" },
+      { label: "Logiciel de gestion sur mesure pour entreprises", href: "/applications-metier-montbeliard" },
     ],
     en: [
       { label: "Website creation in Montbéliard", href: "/creation-site-internet-montbeliard" },
       { label: "Professional showcase website creation", href: "/creation-site-vitrine" },
-      { label: "Custom business apps & internal tools", href: "/applications-metier-montbeliard" },
+      { label: "Custom management software for businesses", href: "/applications-metier-montbeliard" },
     ],
   },
   "combien-coute-un-site-web-2026": {
@@ -1759,12 +1759,12 @@ const relatedReadingBySlug: Record<
   },
   "prise-de-rendez-vous-en-ligne": {
     fr: [
-      { label: "Applications & outils métier sur mesure", href: "/applications-metier-montbeliard" },
+      { label: "Logiciel de gestion sur mesure pour entreprises", href: "/applications-metier-montbeliard" },
       { label: "Nos tarifs et formules", href: "/tarifs" },
       { label: "Parler de mon projet", href: "/contact" },
     ],
     en: [
-      { label: "Custom business apps & internal tools", href: "/applications-metier-montbeliard" },
+      { label: "Custom management software for businesses", href: "/applications-metier-montbeliard" },
       { label: "Our pricing and plans", href: "/tarifs" },
       { label: "Discuss my project", href: "/contact" },
     ],

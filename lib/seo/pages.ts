@@ -160,13 +160,15 @@ export const seoPages = {
   },
   applicationsMetierMontbeliard: {
     path: "/applications-metier-montbeliard",
-    title: "Applications & outils métier sur mesure à Montbéliard",
+    title: "Logiciel de gestion sur mesure pour entreprises à Montbéliard",
     description:
-      "Développement d'applications web et d'outils métier sur mesure à Montbéliard : prise de rendez-vous, suivi de dossiers, devis-factures, tableaux de bord. Devis sous 24h.",
+      "Création de logiciel de gestion sur mesure pour PME et artisans à Montbéliard : clients, devis-factures, planning, stocks, suivi de dossiers, tableaux de bord. Devis sous 24h.",
     keywords: [
       ...sharedKeywords,
-      "application métier sur mesure Montbéliard",
       "logiciel de gestion sur mesure",
+      "création logiciel de gestion entreprise",
+      "logiciel de gestion PME Montbéliard",
+      "application métier sur mesure Montbéliard",
       "application prise de rendez-vous",
       "outil interne entreprise",
       "développeur application web Montbéliard",
@@ -174,7 +176,7 @@ export const seoPages = {
     ],
     priority: 0.9,
     changeFrequency: "monthly",
-    ogLabel: "Applications métier",
+    ogLabel: "Logiciel de gestion",
   },
   creationSiteInternetBelfort: {
     path: "/creation-site-internet-belfort",
@@ -360,9 +362,9 @@ export const seoPagesByLocale = {
     },
     applicationsMetierMontbeliard: {
       path: "/applications-metier-montbeliard",
-      title: "Custom business apps & internal tools in Montbéliard",
+      title: "Custom management software for businesses in Montbéliard",
       description:
-        "Custom web app and internal tool development in Montbéliard: appointment booking, case tracking, quotes and invoicing, dashboards. Quote within 24h.",
+        "Custom management software for SMEs and trades in Montbéliard: clients, quotes and invoices, scheduling, stock, case tracking, dashboards. Quote within 24h.",
       keywords: [
         "custom business application",
         "custom management software",
@@ -425,7 +427,7 @@ export const pageLastModified: Record<SeoPageKey, string> = {
   refonteSiteInternetMontbeliard: "2026-09-03",
   agenceWebMontbeliard: "2026-09-03",
   creationSiteVitrine: "2026-09-03",
-  applicationsMetierMontbeliard: "2026-09-04",
+  applicationsMetierMontbeliard: "2026-11-30",
   tarifs: "2026-09-08",
   creationSiteInternetBelfort: "2026-09-28",
 };

@@ -36,10 +36,10 @@ const services = [
     ),
   },
   {
-    title: "Applications & outils métier",
-    desc: "Prise de rendez-vous, suivi de dossiers, devis-factures : des outils sur mesure calés sur vos process.",
+    title: "Logiciel de gestion sur mesure",
+    desc: "Clients, devis-factures, planning, suivi de dossiers : un logiciel de gestion calé sur les process de votre entreprise.",
     href: "/applications-metier-montbeliard",
-    linkLabel: "Applications métier sur mesure",
+    linkLabel: "Logiciel de gestion sur mesure",
     icon: (
       <svg viewBox="0 0 32 32" fill="none" className="h-10 w-10" aria-hidden>
         <rect x="4" y="5" width="24" height="22" rx="3" stroke="#1d1d1f" strokeWidth="1.6" />

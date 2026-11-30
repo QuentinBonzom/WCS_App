@@ -170,7 +170,7 @@ export const creationSiteInternetBelfortContent: Localized<LocalLandingContent> 
         links: [
           { label: "Nos tarifs", href: "/tarifs" },
           {
-            label: "Applications & outils métier",
+            label: "Logiciel de gestion sur mesure",
             href: "/applications-metier-montbeliard",
           },
           {
@@ -378,7 +378,7 @@ export const creationSiteInternetBelfortContent: Localized<LocalLandingContent> 
         links: [
           { label: "Our pricing", href: "/tarifs" },
           {
-            label: "Business apps & tools",
+            label: "Custom management software",
             href: "/applications-metier-montbeliard",
           },
           {

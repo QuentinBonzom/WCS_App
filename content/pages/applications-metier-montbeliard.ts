@@ -3,28 +3,37 @@ import type { Localized, ServiceLandingContent } from "./types";
 export const applicationsMetierMontbeliardContent: Localized<ServiceLandingContent> =
   {
     fr: {
-      serviceName: "Développement d'applications et d'outils métier sur mesure",
+      serviceName: "Création de logiciel de gestion sur mesure pour entreprises",
       serviceType: "Custom software development",
       jsonLd: {
         keywords: [
-          "application métier sur mesure",
           "logiciel de gestion sur mesure",
-          "application prise de rendez-vous",
+          "création logiciel de gestion entreprise",
+          "logiciel de gestion PME",
+          "application métier sur mesure",
           "outil interne entreprise",
-          "développeur application web Montbéliard",
+          "développeur logiciel Montbéliard",
         ],
       },
-      eyebrow: "Applications & outils métier",
-      titleLines: ["Vos process,", "dans un outil qui vous ressemble."],
+      eyebrow: "Logiciel de gestion sur mesure",
+      titleLines: ["Votre logiciel de gestion,", "taillé pour votre entreprise."],
       intro:
-        "WebCode Studio conçoit des applications web et des outils métier sur mesure pour les entreprises du Pays de Montbéliard : prise de rendez-vous, suivi de dossiers, devis et facturation, tableaux de bord. On remplace les fichiers Excel éparpillés et les ressaisies par une interface simple, faite pour votre façon de travailler.",
-      primaryKeyword: "application métier sur mesure à Montbéliard",
+        "WebCode Studio crée des logiciels de gestion sur mesure pour les entreprises du Pays de Montbéliard et du Nord Franche-Comté : clients, devis et factures, plannings, stocks, suivi de dossiers, tableaux de bord. Un seul outil, accessible depuis le navigateur, à la place des fichiers Excel éparpillés et des ressaisies, conçu autour de votre façon de travailler.",
+      primaryKeyword: "logiciel de gestion sur mesure à Montbéliard",
       proofPoints: [
-        "Un outil calé sur vos process réels, pas un logiciel générique dans lequel vous devez rentrer de force.",
+        "Un logiciel de gestion calé sur vos process réels, pas un logiciel générique dans lequel vous devez rentrer de force.",
         "Une interface sobre et rapide, utilisable par toute l'équipe sans formation lourde, sur ordinateur comme sur mobile.",
         "Une base technique moderne et maintenable : vos données restent les vôtres, l'outil évolue avec votre activité.",
       ],
       sections: [
+        {
+          title: "Gestion commerciale : clients, devis et factures",
+          text: "Un fichier clients centralisé, des devis créés en quelques clics puis transformés en factures, le suivi de ce qui est payé et de ce qui reste à relancer. Toute l'équipe travaille sur les mêmes informations à jour, sans double saisie.",
+        },
+        {
+          title: "Planning, interventions et ressources",
+          text: "Planning d'équipe, affectation des interventions ou des chantiers, suivi du matériel et des stocks : chacun voit ce qu'il a à faire, et vous voyez où en est l'activité, depuis le bureau comme depuis le terrain.",
+        },
         {
           title: "Prise de rendez-vous et agenda en ligne",
           text: "Vos clients réservent un créneau en autonomie, l'agenda se met à jour en temps réel, les rappels automatiques par e-mail ou SMS réduisent les rendez-vous manqués. Synchronisation possible avec vos agendas existants et vos plages d'ouverture.",
@@ -34,12 +43,8 @@ export const applicationsMetierMontbeliardContent: Localized<ServiceLandingConte
           text: "Un espace où chaque client retrouve ses documents, l'avancement de son dossier et ses échanges avec vous. Moins d'e-mails, moins d'appels « où en est-on ? », une relation plus claire et plus professionnelle.",
         },
         {
-          title: "Devis, factures et tableau de bord",
-          text: "Créez un devis en quelques clics, transformez-le en facture, suivez ce qui est payé et ce qui est en attente. Un tableau de bord donne la vision d'ensemble : activité, relances à faire, chiffres du mois.",
-        },
-        {
-          title: "Outils internes et automatisations",
-          text: "Formulaires métier, gestion de stock, planning d'équipe, connexions entre vos outils actuels : on automatise les tâches répétitives pour que votre équipe se concentre sur le travail à valeur.",
+          title: "Tableaux de bord et automatisations",
+          text: "Un tableau de bord donne la vision d'ensemble : activité, relances à faire, chiffres du mois. Formulaires métier, exports, connexions entre vos outils actuels : on automatise les tâches répétitives pour que votre équipe se concentre sur le travail à valeur.",
         },
       ],
       outcomes: [
@@ -77,9 +82,14 @@ export const applicationsMetierMontbeliardContent: Localized<ServiceLandingConte
       faq: [
         {
           question:
-            "Quelle différence avec un CRM du marché comme HubSpot ou Salesforce ?",
+            "Logiciel de gestion sur mesure ou logiciel du marché : que choisir ?",
           answer:
-            "Un logiciel du marché impose sa logique et facture chaque utilisateur et chaque option. Un outil sur mesure part de votre façon de travailler, ne contient que ce dont vous avez besoin, et vous appartient. Pour beaucoup de PME et d'artisans, c'est plus simple à adopter et plus rentable sur la durée.",
+            "Un logiciel du marché (CRM, ERP, logiciel de facturation) impose sa logique et facture chaque utilisateur et chaque option. Un logiciel de gestion sur mesure part de votre façon de travailler, ne contient que ce dont vous avez besoin, et vous appartient. Pour beaucoup de PME et d'artisans, c'est plus simple à adopter et plus rentable sur la durée. Si un outil du marché couvre déjà bien votre besoin, on vous le dira.",
+        },
+        {
+          question: "Combien coûte un logiciel de gestion sur mesure ?",
+          answer:
+            "Le prix dépend du périmètre : nombre de modules, d'utilisateurs, de connexions à d'autres outils. Un premier outil métier démarre à partir de 1 500 €, sur devis. On commence par une première version centrée sur le besoin le plus important, puis on l'enrichit par étapes.",
         },
         {
           question: "Combien de temps pour mettre en place un premier outil ?",
@@ -104,22 +114,23 @@ export const applicationsMetierMontbeliardContent: Localized<ServiceLandingConte
       ],
     },
     en: {
-      serviceName: "Custom business apps and internal tools development",
+      serviceName: "Custom management software development for businesses",
       serviceType: "Custom software development",
       jsonLd: {
         keywords: [
-          "custom business application",
           "custom management software",
+          "business management software development",
+          "custom business application",
           "appointment booking application",
           "internal company tool",
           "web application developer Montbéliard",
         ],
       },
-      eyebrow: "Business apps & internal tools",
-      titleLines: ["Your processes,", "in a tool built around them."],
+      eyebrow: "Custom management software",
+      titleLines: ["Your management software,", "built around your business."],
       intro:
-        "WebCode Studio builds custom web apps and internal tools for businesses around Montbéliard: appointment booking, case tracking, quotes and invoicing, dashboards. We replace scattered spreadsheets and double entry with a simple interface designed for the way you actually work.",
-      primaryKeyword: "custom business application in Montbéliard",
+        "WebCode Studio builds custom management software for businesses around Montbéliard and northern Franche-Comté: clients, quotes and invoices, scheduling, stock, case tracking, dashboards. One browser-based tool instead of scattered spreadsheets and double entry, designed around the way you actually work.",
+      primaryKeyword: "custom management software in Montbéliard",
       proofPoints: [
         "A tool shaped around your real processes, not a generic package you have to bend to fit.",
         "A clean, fast interface the whole team can use without heavy training, on desktop and mobile.",

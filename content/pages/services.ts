@@ -137,8 +137,8 @@ export const servicesContent: Localized<ServicesContent> = {
         href: "/creation-site-vitrine",
       },
       {
-        title: "Applications & outils métier",
-        desc: "Prise de rendez-vous, suivi de dossiers, devis-factures, tableaux de bord : des outils sur mesure calés sur vos process.",
+        title: "Logiciel de gestion sur mesure",
+        desc: "Clients, devis-factures, planning, suivi de dossiers, tableaux de bord : un logiciel de gestion calé sur les process de votre entreprise.",
         href: "/applications-metier-montbeliard",
       },
       {
@@ -256,8 +256,8 @@ export const servicesContent: Localized<ServicesContent> = {
         href: "/creation-site-vitrine",
       },
       {
-        title: "Business apps & internal tools",
-        desc: "Booking, case tracking, quotes and invoicing, dashboards: custom tools shaped around your processes.",
+        title: "Custom management software",
+        desc: "Clients, quotes and invoices, scheduling, case tracking, dashboards: management software shaped around your processes.",
         href: "/applications-metier-montbeliard",
       },
       {

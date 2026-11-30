@@ -26,9 +26,9 @@ export const homeContent = {
         linkLabel: "Création site internet Montbéliard",
       },
       {
-        title: "Applications & outils métier",
-        desc: "Prise de rendez-vous, suivi de dossiers, devis-factures : des outils sur mesure qui remplacent les fichiers éparpillés.",
-        linkLabel: "Applications métier sur mesure",
+        title: "Logiciel de gestion sur mesure",
+        desc: "Clients, devis-factures, planning, suivi de dossiers : un logiciel de gestion pour votre entreprise, qui remplace les fichiers éparpillés.",
+        linkLabel: "Logiciel de gestion sur mesure",
       },
       {
         title: "Design UI/UX",
@@ -84,9 +84,9 @@ export const homeContent = {
         linkLabel: "Website creation in Montbéliard",
       },
       {
-        title: "Business apps & internal tools",
-        desc: "Booking, case tracking, quotes and invoicing: custom tools that replace scattered spreadsheets.",
-        linkLabel: "Custom business apps",
+        title: "Custom management software",
+        desc: "Clients, quotes and invoices, scheduling, case tracking: management software for your business that replaces scattered spreadsheets.",
+        linkLabel: "Custom management software",
       },
       {
         title: "UI/UX Design",
