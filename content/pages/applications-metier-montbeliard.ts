@@ -67,6 +67,12 @@ export const applicationsMetierMontbeliardContent: Localized<ServiceLandingConte
       ],
       relatedLinks: [
         {
+          href: "/blog/prix-logiciel-de-gestion-sur-mesure",
+          label: "Guide : prix et étapes d'un logiciel sur mesure",
+          description:
+            "Ce qui fait varier le prix, comment se déroule un projet et comment démarrer petit.",
+        },
+        {
           href: "/logiciel-gestion-chantier-artisan",
           label: "Logiciel de gestion de chantier pour artisans",
           description:
@@ -179,6 +185,12 @@ export const applicationsMetierMontbeliardContent: Localized<ServiceLandingConte
         "Doubs",
       ],
       relatedLinks: [
+        {
+          href: "/blog/prix-logiciel-de-gestion-sur-mesure",
+          label: "Guide: cost and steps of custom software",
+          description:
+            "What drives the price, how a project unfolds and how to start small.",
+        },
         {
           href: "/logiciel-gestion-chantier-artisan",
           label: "Job-site management software for trades",

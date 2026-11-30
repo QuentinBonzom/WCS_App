@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -34,7 +35,40 @@ export async function generateMetadata({
   return buildPostMetadata(post, "fr");
 }
 
-function Block({ block, lead = false }: { block: ContentBlock; lead?: boolean }) {
+const INLINE_LINK = /\[([^\]]+)\]\((\/[^)\s]*)\)/g;
+
+/** Renders `[label](/internal-path)` markers inside body text as localized links. */
+function RichText({ text, locale }: { text: string; locale: Locale }) {
+  const parts: ReactNode[] = [];
+  let last = 0;
+  for (const match of text.matchAll(INLINE_LINK)) {
+    const [raw, label, href] = match;
+    const start = match.index ?? 0;
+    if (start > last) parts.push(text.slice(last, start));
+    parts.push(
+      <Link
+        key={start}
+        href={localizeHref(href, locale)}
+        className="font-medium text-cobalt underline decoration-cobalt/30 underline-offset-4 hover:decoration-cobalt"
+      >
+        {label}
+      </Link>,
+    );
+    last = start + raw.length;
+  }
+  if (last < text.length) parts.push(text.slice(last));
+  return <>{parts}</>;
+}
+
+function Block({
+  block,
+  locale,
+  lead = false,
+}: {
+  block: ContentBlock;
+  locale: Locale;
+  lead?: boolean;
+}) {
   switch (block.type) {
     case "h2":
       return (
@@ -53,13 +87,13 @@ function Block({ block, lead = false }: { block: ContentBlock; lead?: boolean })
       if (lead) {
         return (
           <p className="text-[clamp(19px,2.4vw,22px)] font-light leading-[1.6] text-ink text-pretty">
-            {block.text}
+            <RichText text={block.text} locale={locale} />
           </p>
         );
       }
       return (
         <p className="mt-6 text-[18px] leading-[1.8] text-slate text-pretty">
-          {block.text}
+          <RichText text={block.text} locale={locale} />
         </p>
       );
     case "ul":
@@ -84,7 +118,9 @@ function Block({ block, lead = false }: { block: ContentBlock; lead?: boolean })
                   strokeLinejoin="round"
                 />
               </svg>
-              {item}
+              <span>
+                <RichText text={item} locale={locale} />
+              </span>
             </li>
           ))}
         </ul>
@@ -152,7 +188,12 @@ export function BlogPostPageContent({
       <article className="bg-snow px-6 py-16">
         <div className="mx-auto max-w-170">
           {post.content.map((block, i) => (
-            <Block key={i} block={block} lead={i === 0 && block.type === "p"} />
+            <Block
+              key={i}
+              block={block}
+              locale={locale}
+              lead={i === 0 && block.type === "p"}
+            />
           ))}
 
           {relatedReading.length > 0 && (

@@ -3,6 +3,7 @@
 
 import type { Locale } from "@/lib/i18n";
 
+/** Body blocks. `p` and `ul` items may contain internal links as `[label](/path)`. */
 export type ContentBlock =
   | { type: "p"; text: string }
   | { type: "h2"; text: string }
@@ -76,12 +77,12 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Le référencement local permet d'apparaître quand un habitant du Pays de Montbéliard tape « plombier Montbéliard », « coiffeur Audincourt » ou « création site web Montbéliard ». Trois leviers comptent vraiment :",
+        text: "Le référencement local permet d'apparaître quand un habitant du Pays de Montbéliard tape « plombier Montbéliard », « coiffeur Audincourt » ou « [création site web Montbéliard](/creation-site-internet-montbeliard) ». Trois leviers comptent vraiment :",
       },
       {
         type: "ul",
         items: [
-          "Une fiche Google Business Profile complète et à jour : c'est le facteur n°1 du référencement local.",
+          "Une [fiche Google Business Profile](/blog/seo-local-par-ou-commencer) complète et à jour : c'est le facteur n°1 du référencement local.",
           "Des pages dédiées à vos services et à votre zone géographique, avec un contenu précis et utile.",
           "Des avis clients réels, réguliers et authentiques, qui renforcent la confiance et le classement.",
         ],
@@ -170,7 +171,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "ul",
         items: [
-          "Le type de projet : un site vitrine est plus accessible qu'une boutique e-commerce ou une application sur mesure.",
+          "Le type de projet : un site vitrine est plus accessible qu'une boutique e-commerce ou une [application sur mesure](/applications-metier-montbeliard).",
           "Le design : un thème standard coûte moins cher qu'un design entièrement personnalisé à votre image.",
           "Les contenus : textes, photos et logos prêts ou à produire changent fortement la charge de travail.",
           "Les fonctionnalités : paiement en ligne, réservation, espace membre, multilingue, connexions à d'autres outils.",
@@ -211,7 +212,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Chez WebCode Studio, le devis est gratuit et personnalisé : on part de votre objectif et de votre budget pour proposer la solution la plus pertinente, sans surcouche inutile. Parlons de votre projet.",
+        text: "Chez WebCode Studio, [nos tarifs de départ sont publics](/tarifs) et le devis est gratuit et personnalisé : on part de votre objectif et de votre budget pour proposer la solution la plus pertinente, sans surcouche inutile. Parlons de votre projet.",
       },
     ],
   },
@@ -325,7 +326,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "La vitesse est un critère direct de classement Google et, surtout, de conversion : au-delà de trois secondes de chargement, une part importante des visiteurs abandonne. Si votre site s'appuie sur un thème lourd bourré d'extensions, ou si les images ne sont pas optimisées, la refonte permet de repartir sur un socle léger et rapide.",
+        text: "La vitesse est un critère direct de classement Google et, surtout, de conversion : au-delà de trois secondes de chargement, une part importante des visiteurs abandonne. Si votre site s'appuie sur un [thème lourd](/blog/nextjs-vs-wordpress-site-entreprise-2026) bourré d'extensions, ou si les images ne sont pas optimisées, la refonte permet de repartir sur un socle léger et rapide.",
       },
       {
         type: "h2",
@@ -395,7 +396,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Si plusieurs de ces sept signes vous parlent, une refonte est probablement rentable. Chez WebCode Studio, à Montbéliard, on commence toujours par un audit de votre site actuel : vous savez ce qu'il faut garder, ce qu'il faut changer, et ce que ça coûte, avant de vous engager.",
+        text: "Si plusieurs de ces sept signes vous parlent, une [refonte](/refonte-site-internet-montbeliard) est probablement rentable. Chez WebCode Studio, à Montbéliard, on commence toujours par un audit de votre site actuel : vous savez ce qu'il faut garder, ce qu'il faut changer, et ce que ça coûte, avant de vous engager.",
       },
     ],
   },
@@ -470,7 +471,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Listez vos prestations, vos horaires et vos règles, puis regardez si une solution du marché coche toutes les cases. Si oui, tant mieux. Sinon, un outil sur mesure, souvent livré par étapes en commençant par la réservation seule, vous évite de plier votre activité à un logiciel. Chez WebCode Studio, on construit ce type d'outil pour les entreprises du Pays de Montbéliard ; on peut regarder ensemble ce qui est le plus pertinent pour vous.",
+        text: "Listez vos prestations, vos horaires et vos règles, puis regardez si une solution du marché coche toutes les cases. Si oui, tant mieux. Sinon, un [outil sur mesure](/applications-metier-montbeliard), souvent livré par étapes en commençant par la réservation seule, vous évite de plier votre activité à un logiciel. Chez WebCode Studio, on construit ce type d'outil pour les entreprises du Pays de Montbéliard ; on peut regarder ensemble ce qui est le plus pertinent pour vous.",
       },
     ],
   },
@@ -518,7 +519,7 @@ export const blogPosts: BlogPost[] = [
           "Beaucoup de contenus à organiser : catalogue, zones géographiques, cas clients",
           "Des fonctionnalités : réservation, espace client, devis en ligne, paiement, multilingue",
           "Une identité visuelle forte à traduire, au-delà d'une trame adaptée",
-          "Une stratégie SEO locale poussée, avec des pages ciblées par service et par ville",
+          "Une [stratégie SEO locale](/blog/seo-local-par-ou-commencer) poussée, avec des pages ciblées par service et par ville",
           "Des connexions à vos autres outils : agenda, comptabilité, fichier client",
         ],
       },
@@ -540,7 +541,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Nos tarifs de départ et ce qui fait varier le prix sont détaillés sur la page Tarifs. Si vous hésitez encore, décrivez-nous votre besoin : on vous dira franchement ce qui est le plus adapté.",
+        text: "Nos tarifs de départ et ce qui fait varier le prix sont détaillés sur la [page Tarifs](/tarifs). Si vous hésitez encore, [décrivez-nous votre besoin](/contact) : on vous dira franchement ce qui est le plus adapté.",
       },
     ],
   },
@@ -594,7 +595,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Un artisan se référence sur des recherches précises : « électricien Audincourt », « plombier Pays de Montbéliard », « menuisier Sochaux ». Deux leviers comptent avant tout : une fiche Google Business Profile complète et à jour, et des pages qui nomment clairement vos métiers et vos villes d'intervention. Les avis clients, demandés simplement après chaque chantier réussi, font le reste.",
+        text: "Un artisan se référence sur des recherches précises : « électricien Audincourt », « plombier Pays de Montbéliard », « menuisier Sochaux ». Deux leviers comptent avant tout : une [fiche Google Business Profile](/blog/seo-local-par-ou-commencer) complète et à jour, et des pages qui nomment clairement vos métiers et vos villes d'intervention. Les avis clients, demandés simplement après chaque chantier réussi, font le reste.",
       },
       {
         type: "h2",
@@ -610,11 +611,11 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Un site vitrine d'artisan bien fait se met en ligne en quelques semaines, à partir de quelques centaines d'euros. L'important n'est pas le prix le plus bas mais le retour : un seul chantier gagné grâce au site le rentabilise souvent. Nos tarifs de départ sont publics et le devis est gratuit.",
+        text: "Un site vitrine d'artisan bien fait se met en ligne en quelques semaines, à partir de quelques centaines d'euros. L'important n'est pas le prix le plus bas mais le retour : un seul chantier gagné grâce au site le rentabilise souvent. [Nos tarifs de départ sont publics](/tarifs) et le devis est gratuit.",
       },
       {
         type: "p",
-        text: "Chez WebCode Studio, à Montbéliard, on travaille avec les artisans et TPE du Doubs et du Nord Franche-Comté. Décrivez-nous votre activité et votre zone : on vous propose une structure de site et un devis clair sous 24 h.",
+        text: "Chez WebCode Studio, à Montbéliard, on travaille avec les artisans et TPE du Doubs et du Nord Franche-Comté. [Décrivez-nous votre activité et votre zone](/contact) : on vous propose une structure de site et un devis clair sous 24 h.",
       },
     ],
   },
@@ -798,7 +799,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "À titre d'exemple, nos sites vitrines en Next.js démarrent à 690 € et nos sites sur mesure à 990 € ; le détail est sur notre page Tarifs. Sur trois ans, l'écart avec un WordPress « bon marché » se réduit souvent, voire s'inverse, une fois la maintenance comptée.",
+        text: "À titre d'exemple, nos sites vitrines en Next.js démarrent à 690 € et nos sites sur mesure à 990 € ; le détail est sur notre [page Tarifs](/tarifs). Sur trois ans, l'écart avec un WordPress « bon marché » se réduit souvent, voire s'inverse, une fois la maintenance comptée.",
       },
       {
         type: "h2",
@@ -963,7 +964,116 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Chez WebCode Studio, on crée des logiciels de gestion de chantier sur mesure pour les artisans du Pays de Montbéliard et du Nord Franche-Comté. On peut venir voir comment vous travaillez et vous dire franchement si un outil sur mesure a du sens pour vous.",
+        text: "Chez WebCode Studio, on crée des [logiciels de gestion de chantier sur mesure](/logiciel-gestion-chantier-artisan) pour les artisans du Pays de Montbéliard et du Nord Franche-Comté. On peut venir voir comment vous travaillez et vous dire franchement si un outil sur mesure a du sens pour vous.",
+      },
+    ],
+  },
+  {
+    slug: "prix-logiciel-de-gestion-sur-mesure",
+    title:
+      "Logiciel de gestion sur mesure : combien ça coûte et comment ça se passe",
+    seoTitle: "Prix d'un logiciel de gestion sur mesure : le guide",
+    description:
+      "Combien coûte un logiciel de gestion sur mesure pour une PME, un artisan ou un commerce ? Ce qui fait varier le prix, les étapes d'un projet, les délais et comment éviter de payer pour des fonctions inutiles.",
+    excerpt:
+      "Ce qui fait varier le prix d'un logiciel de gestion sur mesure, comment se déroule un projet étape par étape, et comment démarrer petit sans se fermer de portes.",
+    keywords: [
+      "logiciel de gestion sur mesure",
+      "prix logiciel sur mesure",
+      "coût développement logiciel de gestion",
+      "logiciel de gestion PME",
+      "création logiciel entreprise",
+    ],
+    category: "Guide",
+    datePublished: "2026-11-30",
+    readingMinutes: 6,
+    content: [
+      {
+        type: "p",
+        text: "Fichiers Excel qui se contredisent, informations recopiées trois fois, abonnements à des logiciels qui ne se parlent pas : à un moment, beaucoup d'entreprises se demandent s'il ne vaudrait pas mieux un outil fait pour elles. La question qui suit est toujours la même : combien ça coûte ? Voici une réponse honnête, et la façon dont un projet se déroule concrètement.",
+      },
+      {
+        type: "h2",
+        text: "Ce qui fait varier le prix",
+      },
+      {
+        type: "p",
+        text: "Un logiciel de gestion sur mesure n'a pas de prix catalogue, parce qu'il dépend de ce qu'il doit faire. Quelques facteurs pèsent bien plus que les autres :",
+      },
+      {
+        type: "ul",
+        items: [
+          "Le nombre de fonctions : un module de devis seul n'a rien à voir avec un outil qui gère devis, planning, stock et facturation.",
+          "Les règles de votre métier : calculs particuliers, étapes de validation, cas spéciaux à prévoir.",
+          "Les utilisateurs : une seule personne au bureau, ou toute une équipe avec des droits différents.",
+          "Les liens avec l'existant : import de vos fichiers, connexion à votre comptabilité ou à d'autres outils.",
+          "L'usage sur téléphone : saisie sur le terrain, photos, signature du client.",
+        ],
+      },
+      {
+        type: "p",
+        text: "À titre de repère, chez WebCode Studio, un premier outil métier démarre [à partir de 1 500 €, sur devis](/tarifs). Le prix final est fixé dans le devis, avant de commencer, à partir d'un besoin écrit noir sur blanc.",
+      },
+      {
+        type: "h2",
+        text: "Comment se déroule un projet",
+      },
+      {
+        type: "h3",
+        text: "1. Comprendre votre façon de travailler",
+      },
+      {
+        type: "p",
+        text: "Avant d'écrire une ligne de code, on regarde comment votre entreprise fonctionne vraiment : qui saisit quoi, où l'information se perd, quelle tâche vous coûte le plus de temps. C'est souvent là que se trouve le premier module à construire.",
+      },
+      {
+        type: "h3",
+        text: "2. Un cahier des charges court et clair",
+      },
+      {
+        type: "p",
+        text: "On écrit ensemble ce que l'outil doit faire, et surtout ce qu'il ne fera pas dans la première version. C'est la meilleure protection contre un budget qui dérape.",
+      },
+      {
+        type: "h3",
+        text: "3. Une première version utile, livrée par étapes",
+      },
+      {
+        type: "p",
+        text: "Plutôt que d'attendre des mois un outil complet, vous recevez une première version qui règle votre problème principal. Vous l'utilisez au quotidien, vous faites des retours, et l'outil s'enrichit ensuite selon ce qui sert vraiment.",
+      },
+      {
+        type: "h3",
+        text: "4. Le suivi dans la durée",
+      },
+      {
+        type: "p",
+        text: "Un logiciel de gestion vit avec votre entreprise. Mises à jour, sauvegardes, évolutions et support font l'objet d'un suivi mensuel ou à la demande, chiffré à part, pour que vous sachiez toujours ce que vous payez.",
+      },
+      {
+        type: "h2",
+        text: "Sur mesure ou logiciel du marché ?",
+      },
+      {
+        type: "p",
+        text: "Si un logiciel existant couvre déjà bien votre besoin, c'est souvent la solution la plus simple, et on vous le dira. Le sur mesure devient pertinent quand votre métier a des règles particulières, quand vous empilez plusieurs abonnements qui ne communiquent pas, ou quand vos équipes ont besoin d'une interface très simple. C'est par exemple le cas de nombreux artisans du bâtiment, pour qui nous créons des [logiciels de gestion de chantier](/logiciel-gestion-chantier-artisan).",
+      },
+      {
+        type: "h2",
+        text: "Comment ne pas payer pour rien",
+      },
+      {
+        type: "ul",
+        items: [
+          "Commencez par la tâche qui vous fait perdre le plus de temps, pas par la liste de toutes les fonctions possibles.",
+          "Exigez un devis qui détaille ce qui est inclus et ce qui ne l'est pas.",
+          "Vérifiez que l'outil et vos données vous appartiennent.",
+          "Prévoyez dès le départ comment l'outil sera suivi et qui le fera évoluer.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Vous voulez savoir ce qu'un outil sur mesure pourrait changer pour votre entreprise ? Découvrez nos [logiciels de gestion sur mesure](/applications-metier-montbeliard) ou [décrivez-nous votre besoin](/contact) : l'échange est gratuit et sans engagement.",
       },
     ],
   },
@@ -1019,12 +1129,12 @@ const blogPostsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Local SEO helps you appear when someone in the Montbeliard area searches for terms like plumber Montbeliard, hairdresser Audincourt or website creation Montbeliard. Three levers matter most:",
+        text: "Local SEO helps you appear when someone in the Montbeliard area searches for terms like plumber Montbeliard, hairdresser Audincourt or [website creation Montbeliard](/creation-site-internet-montbeliard). Three levers matter most:",
       },
       {
         type: "ul",
         items: [
-          "A complete and up-to-date Google Business Profile: this is the number one local SEO factor.",
+          "A complete and up-to-date [Google Business Profile](/blog/seo-local-par-ou-commencer): this is the number one local SEO factor.",
           "Dedicated pages for your services and geographic area, with precise and useful content.",
           "Real, regular and authentic customer reviews, which strengthen trust and ranking.",
         ],
@@ -1113,7 +1223,7 @@ const blogPostsEn: BlogPost[] = [
       {
         type: "ul",
         items: [
-          "The type of project: a showcase website is more accessible than an e-commerce store or a custom application.",
+          "The type of project: a showcase website is more accessible than an e-commerce store or a [custom application](/applications-metier-montbeliard).",
           "The design: a standard theme costs less than a fully custom design created for your brand.",
           "The content: ready-to-use text, photos and logos change the workload significantly.",
           "The features: online payment, booking, member areas, multilingual content and integrations.",
@@ -1154,7 +1264,7 @@ const blogPostsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "At WebCode Studio, the quote is free and personalized. We start from your goal and budget to recommend the most relevant solution, without unnecessary layers. Let's talk about your project.",
+        text: "At WebCode Studio, [our starting prices are public](/tarifs) and the quote is free and personalized. We start from your goal and budget to recommend the most relevant solution, without unnecessary layers. Let's talk about your project.",
       },
     ],
   },
@@ -1267,7 +1377,7 @@ const blogPostsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Speed is a direct Google ranking factor and, above all, a conversion factor: beyond three seconds of loading, a large share of visitors leave. If your site relies on a heavy theme stuffed with plugins, or if images aren't optimized, a redesign lets you start over on a light, fast base.",
+        text: "Speed is a direct Google ranking factor and, above all, a conversion factor: beyond three seconds of loading, a large share of visitors leave. If your site relies on a [heavy theme](/blog/nextjs-vs-wordpress-site-entreprise-2026) stuffed with plugins, or if images aren't optimized, a redesign lets you start over on a light, fast base.",
       },
       {
         type: "h2",
@@ -1337,7 +1447,7 @@ const blogPostsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If several of these seven signs ring true, a redesign is probably worth it. At WebCode Studio, in Montbéliard, we always start with an audit of your current site: you know what to keep, what to change and what it costs before committing.",
+        text: "If several of these seven signs ring true, a [redesign](/refonte-site-internet-montbeliard) is probably worth it. At WebCode Studio, in Montbéliard, we always start with an audit of your current site: you know what to keep, what to change and what it costs before committing.",
       },
     ],
   },
@@ -1411,7 +1521,7 @@ const blogPostsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "List your services, hours and rules, then check whether an off-the-shelf solution ticks every box. If it does, great. If not, a custom tool, often delivered in stages starting with booking alone, spares you from bending your business to a piece of software. At WebCode Studio we build this kind of tool for businesses in the Montbéliard area; we can look together at what makes the most sense for you.",
+        text: "List your services, hours and rules, then check whether an off-the-shelf solution ticks every box. If it does, great. If not, a [custom tool](/applications-metier-montbeliard), often delivered in stages starting with booking alone, spares you from bending your business to a piece of software. At WebCode Studio we build this kind of tool for businesses in the Montbéliard area; we can look together at what makes the most sense for you.",
       },
     ],
   },
@@ -1459,7 +1569,7 @@ const blogPostsEn: BlogPost[] = [
           "A lot of content to organise: catalogue, geographic areas, case studies",
           "Features: booking, client portal, online quotes, payment, multilingual",
           "A strong visual identity to translate, beyond an adapted layout",
-          "Advanced local SEO, with pages targeted by service and by town",
+          "Advanced [local SEO](/blog/seo-local-par-ou-commencer), with pages targeted by service and by town",
           "Connections to your other tools: calendar, accounting, client records",
         ],
       },
@@ -1481,7 +1591,7 @@ const blogPostsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Our starting prices and what drives the cost are detailed on the Pricing page. If you are still unsure, tell us what you need: we will tell you honestly what fits best.",
+        text: "Our starting prices and what drives the cost are detailed on the [Pricing page](/tarifs). If you are still unsure, [tell us what you need](/contact): we will tell you honestly what fits best.",
       },
     ],
   },
@@ -1534,7 +1644,7 @@ const blogPostsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "A tradesperson ranks on precise searches: \"electrician Audincourt\", \"plumber Pays de Montbéliard\", \"carpenter Sochaux\". Two levers matter most: a complete, up-to-date Google Business Profile, and pages that clearly name your trades and the towns you cover. Customer reviews, asked for simply after each successful job, do the rest.",
+        text: "A tradesperson ranks on precise searches: \"electrician Audincourt\", \"plumber Pays de Montbéliard\", \"carpenter Sochaux\". Two levers matter most: a complete, up-to-date [Google Business Profile](/blog/seo-local-par-ou-commencer), and pages that clearly name your trades and the towns you cover. Customer reviews, asked for simply after each successful job, do the rest.",
       },
       {
         type: "h2",
@@ -1550,11 +1660,11 @@ const blogPostsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "A well-built tradesperson's showcase site goes online in a few weeks, from a few hundred euros. What matters is not the lowest price but the return: a single job won thanks to the site often pays for it. Our starting prices are public and the quote is free.",
+        text: "A well-built tradesperson's showcase site goes online in a few weeks, from a few hundred euros. What matters is not the lowest price but the return: a single job won thanks to the site often pays for it. [Our starting prices are public](/tarifs) and the quote is free.",
       },
       {
         type: "p",
-        text: "At WebCode Studio, in Montbéliard, we work with tradespeople and small businesses across the Doubs and Nord Franche-Comté. Tell us about your activity and your area: we will propose a site structure and a clear quote within 24h.",
+        text: "At WebCode Studio, in Montbéliard, we work with tradespeople and small businesses across the Doubs and Nord Franche-Comté. [Tell us about your activity and your area](/contact): we will propose a site structure and a clear quote within 24h.",
       },
     ],
   },
@@ -1737,7 +1847,7 @@ const blogPostsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "As an example, our Next.js showcase sites start at €690 and our custom sites at €990; the details are on our Pricing page. Over three years, the gap with a \"cheap\" WordPress often narrows, or even reverses, once maintenance is counted.",
+        text: "As an example, our Next.js showcase sites start at €690 and our custom sites at €990; the details are on our [Pricing page](/tarifs). Over three years, the gap with a \"cheap\" WordPress often narrows, or even reverses, once maintenance is counted.",
       },
       {
         type: "h2",
@@ -1902,7 +2012,114 @@ const blogPostsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "At WebCode Studio, we build custom job-site management software for trades businesses around Montbéliard and northern Franche-Comté. We can come and see how you work and tell you honestly whether a custom tool makes sense for you.",
+        text: "At WebCode Studio, we build [custom job-site management software](/logiciel-gestion-chantier-artisan) for trades businesses around Montbéliard and northern Franche-Comté. We can come and see how you work and tell you honestly whether a custom tool makes sense for you.",
+      },
+    ],
+  },
+  {
+    slug: "prix-logiciel-de-gestion-sur-mesure",
+    title: "Custom management software: what it costs and how it works",
+    seoTitle: "Custom management software cost: the guide",
+    description:
+      "How much does custom management software cost for a small business, a tradesperson or a shop? What drives the price, the steps of a project, timelines, and how to avoid paying for features you do not need.",
+    excerpt:
+      "What drives the price of custom management software, how a project unfolds step by step, and how to start small without closing any doors.",
+    keywords: [
+      "custom management software",
+      "custom software cost",
+      "management software development price",
+      "small business management software",
+    ],
+    category: "Guide",
+    datePublished: "2026-11-30",
+    readingMinutes: 6,
+    content: [
+      {
+        type: "p",
+        text: "Spreadsheets that contradict each other, information copied three times, subscriptions to tools that do not talk to each other: at some point, many businesses wonder whether a tool built for them would be better. The next question is always the same: how much does it cost? Here is an honest answer, and how a project actually unfolds.",
+      },
+      {
+        type: "h2",
+        text: "What drives the price",
+      },
+      {
+        type: "p",
+        text: "Custom management software has no list price, because it depends on what it must do. A few factors weigh far more than the rest:",
+      },
+      {
+        type: "ul",
+        items: [
+          "The number of features: a quotes module alone is nothing like a tool that handles quotes, scheduling, stock and invoicing.",
+          "The rules of your trade: specific calculations, approval steps, special cases to plan for.",
+          "The users: one person at the office, or a whole team with different access rights.",
+          "Links to what you already use: importing your files, connecting to your accounting or other tools.",
+          "Use on a phone: field entry, photos, customer signature.",
+        ],
+      },
+      {
+        type: "p",
+        text: "As a benchmark, at WebCode Studio a first business tool starts [from €1,500, on quote](/tarifs). The final price is set in the quote, before work begins, based on a needs list written in black and white.",
+      },
+      {
+        type: "h2",
+        text: "How a project unfolds",
+      },
+      {
+        type: "h3",
+        text: "1. Understanding how you work",
+      },
+      {
+        type: "p",
+        text: "Before writing any code, we look at how your business really runs: who enters what, where information gets lost, which task costs you the most time. That is often where the first module to build lies.",
+      },
+      {
+        type: "h3",
+        text: "2. A short, clear specification",
+      },
+      {
+        type: "p",
+        text: "Together we write down what the tool must do, and above all what it will not do in the first version. It is the best protection against a budget that drifts.",
+      },
+      {
+        type: "h3",
+        text: "3. A useful first version, delivered in stages",
+      },
+      {
+        type: "p",
+        text: "Rather than waiting months for a complete tool, you get a first version that solves your main problem. You use it every day, you give feedback, and the tool then grows according to what is actually useful.",
+      },
+      {
+        type: "h3",
+        text: "4. Long-term support",
+      },
+      {
+        type: "p",
+        text: "Management software lives with your business. Updates, backups, improvements and support are covered by monthly or on-demand support, priced separately, so you always know what you pay for.",
+      },
+      {
+        type: "h2",
+        text: "Custom or off-the-shelf?",
+      },
+      {
+        type: "p",
+        text: "If existing software already covers your needs well, it is often the simplest option, and we will tell you so. Custom becomes relevant when your trade has specific rules, when you stack several subscriptions that do not communicate, or when your teams need a very simple interface. That is the case for many construction tradespeople, for whom we build [job-site management software](/logiciel-gestion-chantier-artisan).",
+      },
+      {
+        type: "h2",
+        text: "How not to pay for nothing",
+      },
+      {
+        type: "ul",
+        items: [
+          "Start with the task that costs you the most time, not with a list of every possible feature.",
+          "Ask for a quote that details what is included and what is not.",
+          "Check that the tool and your data belong to you.",
+          "Plan from the start how the tool will be supported and who will evolve it.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Want to know what a custom tool could change for your business? Discover our [custom management software](/applications-metier-montbeliard) or [tell us what you need](/contact): the conversation is free and without commitment.",
       },
     ],
   },
@@ -1969,6 +2186,18 @@ const relatedReadingBySlug: Record<
       { label: "Website redesign in Montbéliard", href: "/refonte-site-internet-montbeliard" },
       { label: "Web agency in Montbéliard", href: "/agence-web-montbeliard" },
       { label: "Professional showcase website creation", href: "/creation-site-vitrine" },
+    ],
+  },
+  "prix-logiciel-de-gestion-sur-mesure": {
+    fr: [
+      { label: "Logiciel de gestion sur mesure pour entreprises", href: "/applications-metier-montbeliard" },
+      { label: "Logiciel de gestion de chantier pour artisans", href: "/logiciel-gestion-chantier-artisan" },
+      { label: "Nos tarifs et formules", href: "/tarifs" },
+    ],
+    en: [
+      { label: "Custom management software for businesses", href: "/applications-metier-montbeliard" },
+      { label: "Job-site management software for trades", href: "/logiciel-gestion-chantier-artisan" },
+      { label: "Our pricing and plans", href: "/tarifs" },
     ],
   },
   "gestion-de-chantier-artisan": {
