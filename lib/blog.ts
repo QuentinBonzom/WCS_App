@@ -860,6 +860,113 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "gestion-de-chantier-artisan",
+    title:
+      "Gestion de chantier artisan : quand Excel et WhatsApp ne suffisent plus",
+    seoTitle: "Gestion de chantier artisan : quand passer à un logiciel",
+    description:
+      "Devis, planning des équipes, photos, heures et matériel : les signes qu'un artisan du bâtiment a besoin d'un vrai outil de gestion de chantier, et comment choisir entre logiciel BTP du marché et outil sur mesure.",
+    excerpt:
+      "Devis éparpillés, planning sur un tableau blanc, photos perdues dans WhatsApp : les signes qu'il est temps de passer à un outil de gestion de chantier, et comment bien choisir.",
+    keywords: [
+      "gestion de chantier artisan",
+      "logiciel gestion de chantier",
+      "logiciel artisan bâtiment",
+      "planning chantier",
+      "suivi de chantier",
+      "logiciel BTP sur mesure",
+    ],
+    category: "Guide",
+    datePublished: "2026-11-30",
+    readingMinutes: 6,
+    content: [
+      {
+        type: "p",
+        text: "Dans beaucoup d'entreprises du bâtiment, la gestion de chantier repose sur un mélange bien connu : un tableau Excel pour les devis, un planning sur le tableau blanc du dépôt, des photos envoyées sur WhatsApp et des heures notées sur un carnet. Tant que l'entreprise est petite, ça tient. Puis un jour, une information se perd et ça coûte un chantier. Voici comment savoir s'il est temps de passer à un vrai outil, et lequel choisir.",
+      },
+      {
+        type: "h2",
+        text: "Les signes qu'il est temps de changer d'organisation",
+      },
+      {
+        type: "ul",
+        items: [
+          "Vous ressaisissez les mêmes informations dans le devis, la facture et le planning",
+          "Des heures ou du matériel ne sont pas facturés parce qu'ils n'ont été notés nulle part",
+          "Vous passez vos soirées ou vos samedis à faire de l'administratif",
+          "Les photos de chantier sont dispersées entre plusieurs téléphones",
+          "Vos clients appellent pour savoir où en est leur chantier",
+          "Vous ne savez pas vraiment quels chantiers sont rentables",
+        ],
+      },
+      {
+        type: "p",
+        text: "Si vous vous reconnaissez dans deux ou trois de ces points, le problème n'est pas votre équipe : c'est l'outil. L'information existe, mais elle n'est pas au même endroit.",
+      },
+      {
+        type: "h2",
+        text: "Ce qu'un outil de gestion de chantier doit faire",
+      },
+      {
+        type: "h3",
+        text: "Des devis et des factures sans ressaisie",
+      },
+      {
+        type: "p",
+        text: "Vos ouvrages et vos prix sont enregistrés une fois. Le devis se monte vite, se transforme en facture à la fin du chantier, et vous voyez ce qui est signé, payé ou à relancer.",
+      },
+      {
+        type: "h3",
+        text: "Un planning partagé avec les équipes",
+      },
+      {
+        type: "p",
+        text: "Qui est sur quel chantier, quel jour, avec quel véhicule. Le planning se met à jour depuis le bureau et chaque compagnon voit sa journée sur son téléphone.",
+      },
+      {
+        type: "h3",
+        text: "Un suivi de chantier rempli sur place",
+      },
+      {
+        type: "p",
+        text: "Photos, notes, heures et matériel sont saisis directement sur le chantier, en quelques gestes. Tout est rattaché au bon client et au bon chantier, sans rien recopier le vendredi soir.",
+      },
+      {
+        type: "h2",
+        text: "Logiciel BTP du marché ou outil sur mesure ?",
+      },
+      {
+        type: "p",
+        text: "Les logiciels BTP du marché couvrent beaucoup de besoins standards, avec un abonnement mensuel souvent calculé par utilisateur. Ils conviennent bien si votre façon de travailler ressemble à celle que le logiciel a prévue. Un outil sur mesure devient intéressant quand :",
+      },
+      {
+        type: "ul",
+        items: [
+          "Votre métier a des étapes ou des calculs particuliers (métrés, découpes, contraintes de chantier)",
+          "Vos équipes sont peu à l'aise avec l'informatique et ont besoin d'une interface très simple",
+          "Vous voulez un seul outil au lieu de trois abonnements qui ne se parlent pas",
+          "Vous voulez que l'outil vous appartienne et évolue avec votre entreprise",
+        ],
+      },
+      {
+        type: "p",
+        text: "Dans tous les cas, le bon réflexe est de tester avec vos vrais chantiers avant de vous engager. Si un logiciel du marché fait déjà ce dont vous avez besoin, c'est souvent la solution la plus simple.",
+      },
+      {
+        type: "h2",
+        text: "Par où commencer",
+      },
+      {
+        type: "p",
+        text: "Ne cherchez pas à tout changer d'un coup. Repérez la tâche qui vous fait perdre le plus de temps (souvent les devis ou le planning), et commencez par elle. Un outil sur mesure peut être livré par étapes : un premier module utile en quelques semaines, puis le reste selon les retours de l'équipe.",
+      },
+      {
+        type: "p",
+        text: "Chez WebCode Studio, on crée des logiciels de gestion de chantier sur mesure pour les artisans du Pays de Montbéliard et du Nord Franche-Comté. On peut venir voir comment vous travaillez et vous dire franchement si un outil sur mesure a du sens pour vous.",
+      },
+    ],
+  },
 ];
 
 const blogPostsEn: BlogPost[] = [
@@ -1692,6 +1799,113 @@ const blogPostsEn: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "gestion-de-chantier-artisan",
+    title:
+      "Job-site management for tradespeople: when spreadsheets and group chats stop working",
+    seoTitle: "Job-site management for trades: when to switch to software",
+    description:
+      "Quotes, crew scheduling, photos, hours and materials: the signs a construction business needs a real job-site management tool, and how to choose between off-the-shelf software and a custom tool.",
+    excerpt:
+      "Scattered quotes, a whiteboard schedule, photos lost in group chats: the signs it is time for a job-site management tool, and how to choose well.",
+    keywords: [
+      "job-site management for tradespeople",
+      "job-site management software",
+      "construction trades software",
+      "crew scheduling",
+      "job tracking",
+      "custom construction software",
+    ],
+    category: "Guide",
+    datePublished: "2026-11-30",
+    readingMinutes: 6,
+    content: [
+      {
+        type: "p",
+        text: "In many construction businesses, running jobs relies on a familiar mix: a spreadsheet for quotes, a schedule on the depot whiteboard, photos sent in group chats and hours written in a notebook. While the business is small, it holds. Then one day a piece of information gets lost and it costs a job. Here is how to tell when it is time for a real tool, and which one to choose.",
+      },
+      {
+        type: "h2",
+        text: "Signs it is time to change how you organise",
+      },
+      {
+        type: "ul",
+        items: [
+          "You re-enter the same information in the quote, the invoice and the schedule",
+          "Hours or materials go unbilled because nobody wrote them down",
+          "You spend evenings or Saturdays on paperwork",
+          "Job photos are scattered across several phones",
+          "Clients call to ask how their job is going",
+          "You do not really know which jobs make money",
+        ],
+      },
+      {
+        type: "p",
+        text: "If two or three of these sound familiar, the problem is not your team: it is the tool. The information exists, but it is not in one place.",
+      },
+      {
+        type: "h2",
+        text: "What a job-site management tool should do",
+      },
+      {
+        type: "h3",
+        text: "Quotes and invoices without double entry",
+      },
+      {
+        type: "p",
+        text: "Your work items and prices are saved once. A quote is quick to build, becomes an invoice when the job is done, and you can see what is signed, paid or needs chasing.",
+      },
+      {
+        type: "h3",
+        text: "A schedule shared with the crews",
+      },
+      {
+        type: "p",
+        text: "Who is on which job, which day, with which van. The schedule is updated from the office and each worker sees their day on their phone.",
+      },
+      {
+        type: "h3",
+        text: "Job tracking filled in on site",
+      },
+      {
+        type: "p",
+        text: "Photos, notes, hours and materials are logged on site in a few taps. Everything is attached to the right client and job, with nothing to copy out on Friday night.",
+      },
+      {
+        type: "h2",
+        text: "Off-the-shelf construction software or a custom tool?",
+      },
+      {
+        type: "p",
+        text: "Off-the-shelf construction software covers many standard needs, usually with a monthly subscription per user. It works well if the way you work matches what the software expects. A custom tool becomes worthwhile when:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Your trade has specific steps or calculations (measurements, cuts, site constraints)",
+          "Your crews are not comfortable with computers and need a very simple interface",
+          "You want one tool instead of three subscriptions that do not talk to each other",
+          "You want to own the tool and have it grow with your business",
+        ],
+      },
+      {
+        type: "p",
+        text: "Either way, test with your real jobs before committing. If existing software already does what you need, it is often the simplest choice.",
+      },
+      {
+        type: "h2",
+        text: "Where to start",
+      },
+      {
+        type: "p",
+        text: "Do not try to change everything at once. Find the task that costs you the most time (often quotes or scheduling) and start there. A custom tool can be delivered in stages: a first useful module in a few weeks, then the rest based on the team's feedback.",
+      },
+      {
+        type: "p",
+        text: "At WebCode Studio, we build custom job-site management software for trades businesses around Montbéliard and northern Franche-Comté. We can come and see how you work and tell you honestly whether a custom tool makes sense for you.",
+      },
+    ],
+  },
 ];
 
 const blogPostsByLocale: Record<Locale, BlogPost[]> = {
@@ -1757,6 +1971,18 @@ const relatedReadingBySlug: Record<
       { label: "Professional showcase website creation", href: "/creation-site-vitrine" },
     ],
   },
+  "gestion-de-chantier-artisan": {
+    fr: [
+      { label: "Logiciel de gestion de chantier pour artisans", href: "/logiciel-gestion-chantier-artisan" },
+      { label: "Nos tarifs et formules", href: "/tarifs" },
+      { label: "Parler de mon projet", href: "/contact" },
+    ],
+    en: [
+      { label: "Job-site management software for trades", href: "/logiciel-gestion-chantier-artisan" },
+      { label: "Our pricing and plans", href: "/tarifs" },
+      { label: "Discuss my project", href: "/contact" },
+    ],
+  },
   "prise-de-rendez-vous-en-ligne": {
     fr: [
       { label: "Logiciel de gestion sur mesure pour entreprises", href: "/applications-metier-montbeliard" },
@@ -1786,11 +2012,13 @@ const relatedReadingBySlug: Record<
       { label: "Création de site internet à Montbéliard", href: "/creation-site-internet-montbeliard" },
       { label: "Nos tarifs et formules", href: "/tarifs" },
       { label: "SEO local : par où commencer", href: "/blog/seo-local-par-ou-commencer" },
+      { label: "Logiciel de gestion de chantier pour artisans", href: "/logiciel-gestion-chantier-artisan" },
     ],
     en: [
       { label: "Website creation in Montbéliard", href: "/creation-site-internet-montbeliard" },
       { label: "Our pricing and plans", href: "/tarifs" },
       { label: "Local SEO: where to start", href: "/blog/seo-local-par-ou-commencer" },
+      { label: "Job-site management software for trades", href: "/logiciel-gestion-chantier-artisan" },
     ],
   },
   "nextjs-vs-wordpress-site-entreprise-2026": {

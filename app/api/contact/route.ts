@@ -49,6 +49,7 @@ export async function POST(request: Request) {
   const company = clean(payload.company, 120);
   const budget = clean(payload.budget, 20);
   const message = clean(payload.message, 5000);
+  const fromPage = clean(payload.fromPage, 200) || "Inconnue (accès direct)";
 
   const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   if (
@@ -79,6 +80,7 @@ export async function POST(request: Request) {
   const safeCompany = escapeHtml(company || "Non précisée");
   const safeBudget = escapeHtml(budgetLabels[budget]);
   const safeMessage = escapeHtml(message).replace(/\n/g, "<br />");
+  const safeFromPage = escapeHtml(fromPage);
   const resend = new Resend(apiKey);
 
   const { error } = await resend.emails.send({
@@ -93,6 +95,7 @@ export async function POST(request: Request) {
       `Email : ${email}`,
       `Entreprise : ${company || "Non précisée"}`,
       `Budget : ${budgetLabels[budget]}`,
+      `Page d'origine : ${fromPage}`,
       "",
       message,
     ].join("\n"),
@@ -104,6 +107,7 @@ export async function POST(request: Request) {
           <tr><td style="padding:8px 0;color:#707070">Email</td><td style="padding:8px 0"><a href="mailto:${safeEmail}">${safeEmail}</a></td></tr>
           <tr><td style="padding:8px 0;color:#707070">Entreprise</td><td style="padding:8px 0">${safeCompany}</td></tr>
           <tr><td style="padding:8px 0;color:#707070">Budget</td><td style="padding:8px 0">${safeBudget}</td></tr>
+          <tr><td style="padding:8px 0;color:#707070">Page d'origine</td><td style="padding:8px 0">${safeFromPage}</td></tr>
         </table>
         <div style="padding:20px;background:#f5f5f7;border-radius:16px">
           <strong>Message</strong>

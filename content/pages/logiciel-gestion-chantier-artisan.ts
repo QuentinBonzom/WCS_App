@@ -80,6 +80,12 @@ export const logicielGestionChantierArtisanContent: Localized<ServiceLandingCont
             "Besoin aussi d'un site pour être trouvé par les particuliers et recevoir des demandes de devis ? On peut faire les deux.",
         },
         {
+          href: "/blog/gestion-de-chantier-artisan",
+          label: "Guide : quand passer à un logiciel de chantier",
+          description:
+            "Les signes qu'Excel et WhatsApp ne suffisent plus, et comment choisir entre logiciel du marché et outil sur mesure.",
+        },
+        {
           href: "/tarifs",
           label: "Nos tarifs",
           description:
@@ -195,6 +201,12 @@ export const logicielGestionChantierArtisanContent: Localized<ServiceLandingCont
           label: "Website creation in Montbéliard",
           description:
             "Also need a website to be found by homeowners and receive quote requests? We can do both.",
+        },
+        {
+          href: "/blog/gestion-de-chantier-artisan",
+          label: "Guide: when to switch to job-site software",
+          description:
+            "The signs spreadsheets and group chats are no longer enough, and how to choose between off-the-shelf and custom.",
         },
         {
           href: "/tarifs",

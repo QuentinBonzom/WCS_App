@@ -58,6 +58,21 @@ const copy = {
   },
 } satisfies Record<Locale, Record<string, string>>;
 
+/**
+ * Where the visitor was right before the contact page: a same-site path
+ * ("/logiciel-gestion-chantier-artisan") or an external host ("google.com").
+ * Lets each enquiry email say which page converted, with no analytics cookie.
+ */
+function previousPage() {
+  try {
+    if (!document.referrer) return "";
+    const ref = new URL(document.referrer);
+    return ref.host === window.location.host ? ref.pathname : ref.host;
+  } catch {
+    return "";
+  }
+}
+
 export function ContactForm({ locale = "fr" }: { locale?: Locale }) {
   const t = copy[locale];
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">(
@@ -76,7 +91,10 @@ export function ContactForm({ locale = "fr" }: { locale?: Locale }) {
     setStatus("sending");
     setErrorMessage("");
 
-    const data = Object.fromEntries(new FormData(form).entries());
+    const data = {
+      ...Object.fromEntries(new FormData(form).entries()),
+      fromPage: previousPage(),
+    };
 
     try {
       const response = await fetch("/api/contact", {
