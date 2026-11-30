@@ -1,9 +1,11 @@
 "use client";
 
-import { Fragment, useRef } from "react";
+import { Fragment, useEffect, useRef } from "react";
 import Image from "next/image";
 import {
+  animate,
   motion,
+  useMotionValue,
   useScroll,
   useSpring,
   useTransform,
@@ -17,6 +19,7 @@ type Labels = {
   titleLines: string[];
   text: string;
   hint: string;
+  hintTouch: string;
   imageAlt: string;
   open: string;
   close: string;
@@ -29,9 +32,14 @@ type Labels = {
 
 /** Enough cards to close the ring even with few projects. */
 const MIN_CARDS = 12;
+/** Tailwind `md`: below it the ring is swiped, from it up it follows the scroll. */
+const DESKTOP_QUERY = "(min-width: 768px)";
+/** Degrees of rotation per pixel swiped. */
+const SWIPE_RATIO = 0.13;
 
 /**
- * Projects laid out on a 3D cylinder that turns with the page scroll.
+ * Projects laid out on a 3D cylinder. On desktop it turns with the page scroll
+ * (pinned section); on phones it is swiped horizontally and the page scrolls normally.
  * Each card opens a native <dialog> with the project in large; the dialogs are
  * server-rendered so the project copy stays in the HTML.
  */
@@ -53,16 +61,35 @@ export function ProjectsRing({
     target: sectionRef,
     offset: ["start start", "end end"],
   });
-  const rotation = useSpring(useTransform(scrollYProgress, [0, 1], [0, -360]), {
-    stiffness: 140,
-    damping: 30,
-    mass: 0.4,
-  });
+  const isDesktop = useRef(true);
+  useEffect(() => {
+    const media = window.matchMedia(DESKTOP_QUERY);
+    const sync = () => {
+      isDesktop.current = media.matches;
+    };
+    sync();
+    media.addEventListener("change", sync);
+    return () => media.removeEventListener("change", sync);
+  }, []);
+
+  const scrolled = useSpring(
+    useTransform(scrollYProgress, (progress) => (isDesktop.current ? progress * -360 : 0)),
+    { stiffness: 140, damping: 30, mass: 0.4 },
+  );
+  const swiped = useMotionValue(0);
+  const rotation = useTransform<number, number>([scrolled, swiped], ([a, b]) => a + b);
+
+  // A swipe must not open the card the finger started on.
+  const swiping = useRef(false);
 
   /** Keyboard users: bring the focused card to the front of the ring. */
   const focusCard = (slot: number) => {
     const section = sectionRef.current;
     if (!section) return;
+    if (!isDesktop.current) {
+      animate(swiped, -slot * step, { type: "spring", stiffness: 140, damping: 30 });
+      return;
+    }
     const travel = section.offsetHeight - window.innerHeight;
     const top = section.getBoundingClientRect().top + window.scrollY;
     window.scrollTo({ top: top + (slot / cards.length) * travel });
@@ -72,9 +99,9 @@ export function ProjectsRing({
     <>
       <section
         ref={sectionRef}
-        className="relative h-[320vh] bg-fog text-ink"
+        className="relative bg-fog text-ink md:h-[320vh]"
       >
-        <div className="sticky top-0 flex h-svh flex-col items-center overflow-clip">
+        <div className="flex flex-col items-center overflow-clip md:sticky md:top-0 md:h-svh">
           <header className="relative z-10 px-6 pt-24 text-center">
             <span className="mb-2 block text-xl font-semibold tracking-tight text-azure sm:text-2xl">
               {labels.eyebrow}
@@ -92,9 +119,33 @@ export function ProjectsRing({
             </p>
           </header>
 
-          <div
-            className="relative flex w-full flex-1 items-center justify-center pb-16 [perspective:2200px] [--w:clamp(250px,30vw,460px)]"
+          <motion.div
+            className="relative flex h-[290px] w-full touch-pan-y items-start justify-center [perspective:2200px] [--w:clamp(250px,30vw,460px)] md:h-auto md:flex-1 md:items-center md:pb-16"
             style={{ ["--r" as string]: `calc(var(--w) * ${(cards.length * 0.172).toFixed(3)})` }}
+            onPanStart={() => {
+              if (isDesktop.current) return;
+              swiping.current = true;
+              swiped.stop();
+            }}
+            onPan={(_, info) => {
+              if (isDesktop.current) return;
+              swiped.set(swiped.get() + info.delta.x * SWIPE_RATIO);
+            }}
+            onPanEnd={(_, info) => {
+              if (isDesktop.current) return;
+              // Glide on, then settle with a card facing the viewer.
+              const velocity = info.velocity.x * SWIPE_RATIO;
+              const landing = swiped.get() + velocity * 0.25;
+              animate(swiped, Math.round(landing / step) * step, {
+                type: "spring",
+                stiffness: 120,
+                damping: 22,
+                velocity,
+              });
+              setTimeout(() => {
+                swiping.current = false;
+              }, 60);
+            }}
           >
             <motion.ul
               className="relative aspect-[1440/913] w-[var(--w)] [transform-style:preserve-3d]"
@@ -113,22 +164,32 @@ export function ProjectsRing({
                   primary={slot < projects.length}
                   label={`${labels.open} ${projects[projectIndex].title}`}
                   appBadge={labels.appBadge}
-                  onOpen={() => dialogs.current[projectIndex]?.showModal()}
+                  onOpen={() => {
+                    if (!swiping.current) dialogs.current[projectIndex]?.showModal();
+                  }}
                   onFocus={() => focusCard(slot)}
                 />
               ))}
             </motion.ul>
-          </div>
+          </motion.div>
 
-          <p className="relative z-10 mb-8 inline-flex items-center gap-2.5 rounded-full bg-snow px-5 py-2.5 text-sm font-semibold text-ink shadow-[0_10px_30px_-10px_rgba(0,0,0,0.3)] ring-1 ring-black/5 sm:text-[15px]">
+          <p className="relative z-10 mb-12 inline-flex items-center gap-2.5 rounded-full bg-snow px-5 py-2.5 text-sm font-semibold text-ink shadow-[0_10px_30px_-10px_rgba(0,0,0,0.3)] ring-1 ring-black/5 sm:text-[15px] md:mb-8">
             <svg
               viewBox="0 0 24 24"
               aria-hidden="true"
-              className="h-4 w-4 fill-none stroke-azure stroke-[2.5] motion-safe:animate-bounce"
+              className="hidden h-4 w-4 fill-none stroke-azure stroke-[2.5] motion-safe:animate-bounce md:block"
             >
               <path d="M12 5v14M6 13l6 6 6-6" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
-            {labels.hint}
+            <svg
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              className="h-4 w-5 fill-none stroke-azure stroke-[2.5] motion-safe:animate-pulse md:hidden"
+            >
+              <path d="M2 12h20M7 7l-5 5 5 5M17 7l5 5-5 5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+            <span className="hidden md:inline">{labels.hint}</span>
+            <span className="md:hidden">{labels.hintTouch}</span>
           </p>
         </div>
       </section>

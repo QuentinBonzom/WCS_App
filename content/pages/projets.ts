@@ -41,6 +41,7 @@ export type ProjetsContent = {
   imageAlt: string;
   /** 3D ring: scroll hint, card button prefix, dialog close label */
   ringHint: string;
+  ringHintTouch: string;
   openProject: string;
   close: string;
   appBadge: string;
@@ -145,6 +146,7 @@ export const projetsContent: Localized<ProjetsContent> = {
     visitButton: "Visiter le site",
     imageAlt: "Page d'accueil du site",
     ringHint: "Faites défiler · cliquez sur un projet",
+    ringHintTouch: "Glissez · touchez un projet",
     openProject: "Voir le projet",
     close: "Fermer",
     appBadge: "Application iOS",
@@ -177,6 +179,7 @@ export const projetsContent: Localized<ProjetsContent> = {
     visitButton: "Visit website",
     imageAlt: "Homepage preview for",
     ringHint: "Scroll · click a project",
+    ringHintTouch: "Swipe · tap a project",
     openProject: "View project",
     close: "Close",
     appBadge: "iOS app",

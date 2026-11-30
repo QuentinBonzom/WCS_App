@@ -178,6 +178,24 @@ export const seoPages = {
     changeFrequency: "monthly",
     ogLabel: "Logiciel de gestion",
   },
+  logicielGestionChantierArtisan: {
+    path: "/logiciel-gestion-chantier-artisan",
+    title: "Logiciel de gestion de chantier sur mesure pour artisans",
+    description:
+      "Logiciel de gestion de chantier sur mesure pour artisans du bâtiment à Montbéliard et Belfort : devis, planning des équipes, suivi de chantier sur téléphone, facturation. Devis sous 24h.",
+    keywords: [
+      ...sharedKeywords,
+      "logiciel gestion de chantier artisan",
+      "logiciel de gestion BTP sur mesure",
+      "logiciel couvreur",
+      "logiciel charpentier",
+      "planning chantier artisan",
+      "logiciel artisan Montbéliard",
+    ],
+    priority: 0.85,
+    changeFrequency: "monthly",
+    ogLabel: "Gestion de chantier",
+  },
   creationSiteInternetBelfort: {
     path: "/creation-site-internet-belfort",
     title: "Création de site internet à Belfort",
@@ -376,6 +394,21 @@ export const seoPagesByLocale = {
       changeFrequency: "monthly",
       ogLabel: "Business apps",
     },
+    logicielGestionChantierArtisan: {
+      path: "/logiciel-gestion-chantier-artisan",
+      title: "Custom job-site management software for tradespeople",
+      description:
+        "Custom job-site management software for construction trades in Montbéliard and Belfort: quotes, crew scheduling, on-site job tracking from a phone, invoicing. Quote within 24h.",
+      keywords: [
+        "job-site management software for tradespeople",
+        "custom construction management software",
+        "roofer software",
+        "crew scheduling software",
+      ],
+      priority: 0.85,
+      changeFrequency: "monthly",
+      ogLabel: "Job-site software",
+    },
     creationSiteInternetBelfort: {
       path: "/creation-site-internet-belfort",
       title: "Web design & development in Belfort",
@@ -428,6 +461,7 @@ export const pageLastModified: Record<SeoPageKey, string> = {
   agenceWebMontbeliard: "2026-09-03",
   creationSiteVitrine: "2026-09-03",
   applicationsMetierMontbeliard: "2026-11-30",
+  logicielGestionChantierArtisan: "2026-11-30",
   tarifs: "2026-09-08",
   creationSiteInternetBelfort: "2026-09-28",
 };

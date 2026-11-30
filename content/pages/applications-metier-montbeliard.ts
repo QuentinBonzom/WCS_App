@@ -67,6 +67,12 @@ export const applicationsMetierMontbeliardContent: Localized<ServiceLandingConte
       ],
       relatedLinks: [
         {
+          href: "/logiciel-gestion-chantier-artisan",
+          label: "Logiciel de gestion de chantier pour artisans",
+          description:
+            "Couvreur, charpentier, maçon ? Devis, planning des équipes et suivi de chantier depuis le téléphone, dans un outil fait pour le bâtiment.",
+        },
+        {
           href: "/creation-site-internet-montbeliard",
           label: "Création de site internet à Montbéliard",
           description:
@@ -173,6 +179,12 @@ export const applicationsMetierMontbeliardContent: Localized<ServiceLandingConte
         "Doubs",
       ],
       relatedLinks: [
+        {
+          href: "/logiciel-gestion-chantier-artisan",
+          label: "Job-site management software for trades",
+          description:
+            "Roofer, carpenter, mason? Quotes, crew scheduling and on-site job tracking from a phone, in a tool built for construction.",
+        },
         {
           href: "/creation-site-internet-montbeliard",
           label: "Website creation in Montbéliard",

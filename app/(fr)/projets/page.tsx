@@ -23,6 +23,7 @@ export function ProjetsPage({ locale = "fr" }: { locale?: Locale }) {
           titleLines: t.titleLines,
           text: t.headerText,
           hint: t.ringHint,
+          hintTouch: t.ringHintTouch,
           imageAlt: t.imageAlt,
           open: t.openProject,
           close: t.close,
