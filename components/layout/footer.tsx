@@ -27,6 +27,7 @@ export function Footer() {
         { href: p("/applications-metier-montbeliard"), label: t.mobileApps },
         { href: p("/services"), label: t.uiUx },
         { href: p("/projets"), label: t.projects },
+        { href: p("/a-propos"), label: t.about },
         { href: p("/blog"), label: "Blog" },
       ],
     },
@@ -109,9 +110,19 @@ export function Footer() {
       </div>
 
       <div className="mx-auto max-w-[1200px] border-t border-white/20 px-6 py-5">
-        <p className="text-xs text-white/80">
-          © 2026 WebCode Studio. {t.rights}
-        </p>
+        <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+          <p className="text-xs text-white/80">
+            © 2026 WebCode Studio · Quentin Bonzom. {t.rights}
+          </p>
+          <nav aria-label={t.legalNav} className="flex flex-wrap gap-x-5 gap-y-1">
+            <Link href={p("/mentions-legales")} className={linkCls}>
+              {t.legalNotice}
+            </Link>
+            <Link href={p("/confidentialite")} className={linkCls}>
+              {t.privacy}
+            </Link>
+          </nav>
+        </div>
       </div>
     </footer>
   );

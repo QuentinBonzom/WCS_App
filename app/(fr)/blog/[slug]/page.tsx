@@ -133,11 +133,15 @@ const postCopy = {
     back: "‹ Tous les articles",
     ctaTitle: "Un projet de site web ?",
     relatedTitle: "Sur le même sujet",
+    by: "Par",
+    role: ", fondateur de WebCode Studio",
   },
   en: {
     back: "‹ All articles",
     ctaTitle: "Planning a website project?",
     relatedTitle: "Related reading",
+    by: "By",
+    role: ", founder of WebCode Studio",
   },
 } as const satisfies Record<Locale, object>;
 
@@ -178,6 +182,17 @@ export function BlogPostPageContent({
               {post.readingMinutes} {common.minutesRead}
             </span>
           </div>
+          <p className="mt-3 text-[15px] text-graphite">
+            {t.by}{" "}
+            <Link
+              href={localizeHref("/a-propos", locale)}
+              rel="author"
+              className="font-medium text-cobalt hover:underline"
+            >
+              Quentin Bonzom
+            </Link>
+            {t.role}
+          </p>
           <h1 className="mt-4 text-[clamp(34px,6vw,60px)] font-bold leading-[1.06] tracking-[-0.02em] text-balance">
             {post.title}
           </h1>

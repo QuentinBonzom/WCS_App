@@ -1,4 +1,5 @@
 import { defaultLocale, localizedPath, type Locale } from "@/lib/i18n";
+import { publisher } from "@/content/pages/legal";
 import type { BlogPost } from "@/lib/blog";
 import {
   absoluteUrl,
@@ -57,6 +58,9 @@ export function baseJsonLd(locale: Locale = defaultLocale) {
         email: siteConfig.email,
         telephone: siteConfig.phone,
         sameAs: siteConfig.sameAs,
+        founder: { "@id": absoluteUrl("/a-propos#person") },
+        foundingDate: publisher.foundingDate,
+        taxID: publisher.siren.replace(/\s/g, ""),
         description: siteDescriptions[locale],
         priceRange: locale === "en" ? "From €690" : "À partir de 690 €",
         openingHoursSpecification: siteConfig.openingHours.map((spec) => ({
@@ -390,18 +394,12 @@ export function blogPostingJsonLd(
         articleSection: post.category,
         image: absoluteUrl(postOgImage(post)),
         author: {
-          "@type": "Organization",
-          name: siteConfig.name,
-          url: siteConfig.url,
+          "@type": "Person",
+          "@id": absoluteUrl("/a-propos#person"),
+          name: publisher.name,
+          url: absoluteUrl("/a-propos"),
         },
-        publisher: {
-          "@type": "Organization",
-          name: siteConfig.name,
-          logo: {
-            "@type": "ImageObject",
-            url: absoluteUrl(siteConfig.logoPath),
-          },
-        },
+        publisher: { "@id": absoluteUrl("#organization") },
       },
     ],
   };
@@ -462,6 +460,63 @@ export function pricingJsonLd({
           name: item.question,
           acceptedAnswer: { "@type": "Answer", text: item.answer },
         })),
+      },
+    ],
+  };
+}
+
+/** The founder, on the about page; referenced by BlogPosting.author and Organization.founder. */
+export function personJsonLd(locale: Locale = defaultLocale) {
+  const page = getSeoPage("aPropos", locale);
+  const url = absoluteUrl(localizedPath(page.path, locale));
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      breadcrumbListJsonLd(
+        [
+          { name: locale === "fr" ? "Accueil" : "Home", path: "/" },
+          { name: locale === "fr" ? "À propos" : "About", path: page.path },
+        ],
+        locale,
+      ),
+      {
+        "@type": "ProfilePage",
+        "@id": `${url}#page`,
+        url,
+        name: page.title,
+        inLanguage: locale,
+        mainEntity: { "@id": absoluteUrl("/a-propos#person") },
+      },
+      {
+        "@type": "Person",
+        "@id": absoluteUrl("/a-propos#person"),
+        name: publisher.name,
+        url: absoluteUrl("/a-propos"),
+        jobTitle:
+          locale === "fr"
+            ? "Fondateur et développeur web"
+            : "Founder and web developer",
+        worksFor: { "@id": absoluteUrl("#organization") },
+        hasCredential: {
+          "@type": "EducationalOccupationalCredential",
+          name:
+            locale === "fr"
+              ? "Titre professionnel Développeur Web et Web Mobile (DWWM)"
+              : "French professional title Web and Mobile Web Developer (DWWM)",
+          credentialCategory: "professional certification",
+        },
+        knowsAbout: [
+          "développement web",
+          "logiciel de gestion sur mesure",
+          "Next.js",
+          "React",
+          "SEO local",
+        ],
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: siteConfig.location.city,
+          addressCountry: siteConfig.location.country,
+        },
       },
     ],
   };

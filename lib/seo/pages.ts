@@ -232,6 +232,34 @@ export const seoPages = {
     changeFrequency: "monthly",
     ogLabel: "Tarifs",
   },
+  aPropos: {
+    path: "/a-propos",
+    title: "À propos : Quentin Bonzom, fondateur de WebCode Studio",
+    description:
+      "Quentin Bonzom, développeur web à Montbéliard et fondateur de WebCode Studio : parcours, façon de travailler et engagements.",
+    keywords: ["WebCode Studio", "Quentin Bonzom", "développeur web Montbéliard"],
+    priority: 0.6,
+    changeFrequency: "yearly",
+    ogLabel: "À propos",
+  },
+  mentionsLegales: {
+    path: "/mentions-legales",
+    title: "Mentions légales",
+    description:
+      "Mentions légales du site WebCode Studio : éditeur, statut, SIRET, hébergeur et propriété intellectuelle.",
+    keywords: ["mentions légales WebCode Studio"],
+    priority: 0.2,
+    changeFrequency: "yearly",
+  },
+  confidentialite: {
+    path: "/confidentialite",
+    title: "Politique de confidentialité",
+    description:
+      "Comment WebCode Studio traite les données envoyées via le formulaire de contact : finalité, durée de conservation, sous-traitants et vos droits.",
+    keywords: ["politique de confidentialité WebCode Studio"],
+    priority: 0.2,
+    changeFrequency: "yearly",
+  },
 } satisfies Record<string, SeoPage>;
 
 export const seoPagesByLocale = {
@@ -440,6 +468,34 @@ export const seoPagesByLocale = {
       changeFrequency: "monthly",
       ogLabel: "Pricing",
     },
+    aPropos: {
+      path: "/a-propos",
+      title: "About: Quentin Bonzom, founder of WebCode Studio",
+      description:
+        "Quentin Bonzom, web developer in Montbéliard and founder of WebCode Studio: background, way of working and commitments.",
+      keywords: ["WebCode Studio", "Quentin Bonzom"],
+      priority: 0.6,
+      changeFrequency: "yearly",
+      ogLabel: "About",
+    },
+    mentionsLegales: {
+      path: "/mentions-legales",
+      title: "Legal notice",
+      description:
+        "Legal notice for the WebCode Studio website: publisher, status, SIRET, host and intellectual property.",
+      keywords: ["WebCode Studio legal notice"],
+      priority: 0.2,
+      changeFrequency: "yearly",
+    },
+    confidentialite: {
+      path: "/confidentialite",
+      title: "Privacy policy",
+      description:
+        "How WebCode Studio handles data sent through the contact form: purpose, retention, processors and your rights.",
+      keywords: ["WebCode Studio privacy policy"],
+      priority: 0.2,
+      changeFrequency: "yearly",
+    },
   },
 } satisfies Record<Locale, Record<keyof typeof seoPages, SeoPage>>;
 
@@ -464,6 +520,9 @@ export const pageLastModified: Record<SeoPageKey, string> = {
   logicielGestionChantierArtisan: "2026-12-04",
   tarifs: "2026-12-04",
   creationSiteInternetBelfort: "2026-12-04",
+  aPropos: "2026-12-04",
+  mentionsLegales: "2026-12-04",
+  confidentialite: "2026-12-04",
 };
 
 export function getSeoPage(key: SeoPageKey, locale: Locale = defaultLocale) {

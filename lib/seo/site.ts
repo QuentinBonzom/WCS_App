@@ -65,7 +65,8 @@ export const siteConfig = {
   /** Public profiles used for Organization.sameAs (entity linking). */
   sameAs: [
     "https://www.instagram.com/webcode_studio/",
-    "https://share.google/DusAeXtFGhc6x0sCo",
+    // Google Business Profile, by its stable CID (from the owner's share link).
+    "https://www.google.com/maps?cid=14462887755390866278",
   ],
   /** Business hours (confirmed by the owner, Dec 2026). */
   openingHours: [

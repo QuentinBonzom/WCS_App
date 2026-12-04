@@ -38,8 +38,7 @@ export type PricingContent = {
   finalCta: { eyebrow: string; heading: string; text: string; ctaLabel: string };
 };
 
-// NOTE (Quentin): adapte `priceNote` selon ton statut TVA
-// (micro-entreprise → "TVA non applicable, art. 293 B du CGI" ; sinon "prix HT").
+// VAT: micro-entreprise under franchise en base (confirmed Dec 2026).
 export const tarifsContent: Localized<PricingContent> = {
   fr: {
     serviceName: "Tarifs de création de site internet et d'outils métier",
@@ -100,7 +99,7 @@ export const tarifsContent: Localized<PricingContent> = {
       },
     ],
     priceNote:
-      "Tarifs indicatifs 2026, en euros. Le périmètre exact et le prix final sont fixés dans le devis. Le devis est gratuit, sans engagement, avec une réponse sous 24 h.",
+      "Tarifs indicatifs 2026, en euros, TVA non applicable (art. 293 B du CGI). Le périmètre exact et le prix final sont fixés dans le devis. Le devis est gratuit, sans engagement, avec une réponse sous 24 h.",
     includedEyebrow: "Toujours inclus",
     includedHeading: "Ce que vous obtenez quel que soit le budget.",
     included: [
@@ -236,7 +235,7 @@ export const tarifsContent: Localized<PricingContent> = {
       },
     ],
     priceNote:
-      "Indicative 2026 prices, in euros. The exact scope and final price are set in the quote. It is free, with no commitment and a reply within 24h.",
+      "Indicative 2026 prices, in euros, VAT not applicable (art. 293 B of the French tax code). The exact scope and final price are set in the quote. It is free, with no commitment and a reply within 24h.",
     includedEyebrow: "Always included",
     includedHeading: "What you get whatever the budget.",
     included: [

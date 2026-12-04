@@ -1,7 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import type { Locale } from "@/lib/i18n";
+import Link from "next/link";
+import { localizedPath, type Locale } from "@/lib/i18n";
 
 const inputCls =
   "rounded-xl border border-transparent bg-silver px-4 py-3 text-[17px] text-ink outline-none transition-colors placeholder:text-graphite focus:border-azure focus:bg-snow focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-azure";
@@ -10,6 +11,8 @@ const copy = {
   fr: {
     honeypot: "Laissez ce champ vide",
     phone: "Téléphone (facultatif)",
+    privacyNote: "Vos informations servent uniquement à répondre à votre demande.",
+    privacyLink: "Politique de confidentialité",
     phonePlaceholder: "Pour être rappelé",
     title: "Parlez-nous de votre projet",
     name: "Nom complet",
@@ -37,6 +40,8 @@ const copy = {
   en: {
     honeypot: "Leave this field empty",
     phone: "Phone (optional)",
+    privacyNote: "Your details are used only to answer your request.",
+    privacyLink: "Privacy policy",
     phonePlaceholder: "If you prefer a call back",
     title: "Tell us about your project",
     name: "Full name",
@@ -217,6 +222,16 @@ export function ContactForm({ locale = "fr" }: { locale?: Locale }) {
         }
       >
         {status === "error" ? errorMessage : ""}
+      </p>
+      <p className="mt-5 text-xs leading-relaxed text-graphite">
+        {t.privacyNote}{" "}
+        <Link
+          href={localizedPath("/confidentialite", locale)}
+          className="text-cobalt underline underline-offset-2"
+        >
+          {t.privacyLink}
+        </Link>
+        .
       </p>
     </form>
   );

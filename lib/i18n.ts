@@ -100,6 +100,10 @@ export const dictionary = {
       internationalClients: "Pays de Montbéliard, Belfort · à distance partout en France",
       response: "Réponse sous 24h garantie",
       rights: "Tous droits réservés.",
+      about: "À propos",
+      legalNav: "Informations légales",
+      legalNotice: "Mentions légales",
+      privacy: "Confidentialité",
     },
     common: {
       startProject: "Démarrer mon projet",
@@ -150,6 +154,10 @@ export const dictionary = {
       internationalClients: "Montbéliard & Belfort area · remote across France",
       response: "Guaranteed reply within 24h",
       rights: "All rights reserved.",
+      about: "About",
+      legalNav: "Legal information",
+      legalNotice: "Legal notice",
+      privacy: "Privacy",
     },
     common: {
       startProject: "Start my project",
