@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { locales, localizedPath } from "@/lib/i18n";
+import { indexedLocales, localizedPath } from "@/lib/i18n";
 import {
   absoluteUrl,
   pageLastModified,
@@ -15,27 +15,32 @@ function loc(path: string) {
   return absoluteUrl(path).replace(/\/$/, "");
 }
 
+/** The blog index changes whenever a post is published or updated. */
+function latestPostDate(locale: (typeof indexedLocales)[number]) {
+  return getAllPosts(locale)
+    .map((post) => post.dateModified ?? post.datePublished)
+    .sort()
+    .at(-1)!;
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticEntries: MetadataRoute.Sitemap = locales.flatMap((locale) =>
+  const staticEntries: MetadataRoute.Sitemap = indexedLocales.flatMap((locale) =>
     (
       Object.entries(seoPagesByLocale[locale]) as [SeoPageKey, SeoPage][]
     ).map(([key, page]) => ({
       url: loc(localizedPath(page.path, locale)),
-      lastModified: new Date(page.lastModified ?? pageLastModified[key]),
+      lastModified: new Date(
+        key === "blog"
+          ? latestPostDate(locale)
+          : (page.lastModified ?? pageLastModified[key]),
+      ),
       changeFrequency: page.changeFrequency,
       priority: page.priority,
-      alternates: {
-        languages: {
-          fr: loc(page.path),
-          en: loc(localizedPath(page.path, "en")),
-          "x-default": loc(page.path),
-        },
-      },
       images: page.images?.map((image) => absoluteUrl(image)),
     })),
   );
 
-  const postEntries: MetadataRoute.Sitemap = locales.flatMap((locale) =>
+  const postEntries: MetadataRoute.Sitemap = indexedLocales.flatMap((locale) =>
     getAllPosts(locale).map((post) => {
       const path = postPath(post);
       return {
@@ -43,13 +48,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
         lastModified: new Date(post.dateModified ?? post.datePublished),
         changeFrequency: "monthly" as const,
         priority: 0.6,
-        alternates: {
-          languages: {
-            fr: loc(path),
-            en: loc(localizedPath(path, "en")),
-            "x-default": loc(path),
-          },
-        },
       };
     }),
   );

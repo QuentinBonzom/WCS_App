@@ -14,10 +14,27 @@ export function Counter({
 }) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, amount: 0.4 });
-  const [val, setVal] = useState(0);
+  // Server HTML shows the real figure (crawlers, no-JS). After hydration the
+  // counter resets to 0 only while it is still off-screen, then counts up.
+  const [val, setVal] = useState(target);
+  const [armed, setArmed] = useState(false);
 
   useEffect(() => {
-    if (!inView) return;
+    const el = ref.current;
+    if (!el) return;
+    const rect = el.getBoundingClientRect();
+    const offscreen = rect.top > window.innerHeight || rect.bottom < 0;
+    const reducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    if (offscreen && !reducedMotion) {
+      setVal(0);
+      setArmed(true);
+    }
+  }, []);
+
+  useEffect(() => {
+    if (!inView || !armed) return;
     let raf = 0;
     const start = performance.now();
     const dur = 1600;
@@ -30,7 +47,7 @@ export function Counter({
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [inView, target]);
+  }, [inView, armed, target]);
 
   return (
     <span ref={ref}>

@@ -1,5 +1,13 @@
 export const locales = ["fr", "en"] as const;
 
+/**
+ * Locales submitted to search engines. The English pages stay online for
+ * visitors but are `noindex` and left out of the sitemap/hreflang: the
+ * business is local and French-speaking, and thin EN translations were being
+ * reported as "crawled, not indexed".
+ */
+export const indexedLocales = ["fr"] as const;
+
 export type Locale = (typeof locales)[number];
 
 export const defaultLocale: Locale = "fr";
@@ -76,7 +84,7 @@ export const dictionary = {
       description:
         "Studio web à Montbéliard : sites internet, applications et outils métier sur mesure pour les entreprises et artisans du Doubs et du Nord Franche-Comté. Un seul interlocuteur, du devis à la mise en ligne.",
       expertise: "Expertises",
-      searches: "Recherches",
+      searches: "Près de chez vous",
       contact: "Contact",
       webCreation: "Création de site internet",
       mobileApps: "Logiciel de gestion sur mesure",
@@ -89,7 +97,7 @@ export const dictionary = {
       showcaseWebsite: "Création site vitrine",
       redesign: "Refonte site internet Montbéliard",
       pricing: "Tarifs et devis",
-      internationalClients: "Clients internationaux",
+      internationalClients: "Pays de Montbéliard, Belfort · à distance partout en France",
       response: "Réponse sous 24h garantie",
       rights: "Tous droits réservés.",
     },
@@ -126,7 +134,7 @@ export const dictionary = {
       description:
         "Web studio in Montbéliard: custom websites, applications and business tools for companies and artisans across the Doubs and Nord Franche-Comté. One point of contact, from quote to launch.",
       expertise: "Expertise",
-      searches: "Searches",
+      searches: "Local services",
       contact: "Contact",
       webCreation: "Website creation",
       mobileApps: "Custom management software",
@@ -139,7 +147,7 @@ export const dictionary = {
       showcaseWebsite: "Showcase website creation",
       redesign: "Website redesign in Montbéliard",
       pricing: "Pricing & quote",
-      internationalClients: "International clients",
+      internationalClients: "Montbéliard & Belfort area · remote across France",
       response: "Guaranteed reply within 24h",
       rights: "All rights reserved.",
     },

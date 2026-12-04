@@ -40,13 +40,14 @@ export async function POST(request: Request) {
   }
 
   // Honeypot: return a neutral success so automated submissions do not retry.
-  if (clean(payload.website, 200)) {
+  if (clean(payload.hp_trap, 200)) {
     return NextResponse.json({ ok: true });
   }
 
   const name = clean(payload.name, 100);
   const email = clean(payload.email, 254).toLowerCase();
   const company = clean(payload.company, 120);
+  const phone = clean(payload.phone, 30);
   const budget = clean(payload.budget, 20);
   const message = clean(payload.message, 5000);
   const fromPage = clean(payload.fromPage, 200) || "Inconnue (accès direct)";
@@ -78,6 +79,7 @@ export async function POST(request: Request) {
   const safeName = escapeHtml(name);
   const safeEmail = escapeHtml(email);
   const safeCompany = escapeHtml(company || "Non précisée");
+  const safePhone = escapeHtml(phone || "Non précisé");
   const safeBudget = escapeHtml(budgetLabels[budget]);
   const safeMessage = escapeHtml(message).replace(/\n/g, "<br />");
   const safeFromPage = escapeHtml(fromPage);
@@ -94,6 +96,7 @@ export async function POST(request: Request) {
       `Nom : ${name}`,
       `Email : ${email}`,
       `Entreprise : ${company || "Non précisée"}`,
+      `Téléphone : ${phone || "Non précisé"}`,
       `Budget : ${budgetLabels[budget]}`,
       `Page d'origine : ${fromPage}`,
       "",
@@ -106,6 +109,7 @@ export async function POST(request: Request) {
           <tr><td style="padding:8px 0;color:#707070">Nom</td><td style="padding:8px 0"><strong>${safeName}</strong></td></tr>
           <tr><td style="padding:8px 0;color:#707070">Email</td><td style="padding:8px 0"><a href="mailto:${safeEmail}">${safeEmail}</a></td></tr>
           <tr><td style="padding:8px 0;color:#707070">Entreprise</td><td style="padding:8px 0">${safeCompany}</td></tr>
+          <tr><td style="padding:8px 0;color:#707070">Téléphone</td><td style="padding:8px 0">${safePhone}</td></tr>
           <tr><td style="padding:8px 0;color:#707070">Budget</td><td style="padding:8px 0">${safeBudget}</td></tr>
           <tr><td style="padding:8px 0;color:#707070">Page d'origine</td><td style="padding:8px 0">${safeFromPage}</td></tr>
         </table>

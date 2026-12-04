@@ -15,6 +15,11 @@ export const logicielGestionChantierArtisanContent: Localized<ServiceLandingCont
           "devis facture artisan bâtiment",
         ],
       },
+      headings: {
+        sectionsTitle: "Ce que votre outil peut faire.",
+        outcomesTitle: "Moins d'administratif, plus de temps pour votre métier.",
+        ctaTitle: "Parlons de votre outil.",
+      },
       eyebrow: "Artisans du bâtiment",
       titleLines: ["Votre logiciel de chantier,", "fait pour votre entreprise."],
       intro:
@@ -137,6 +142,11 @@ export const logicielGestionChantierArtisanContent: Localized<ServiceLandingCont
           "crew scheduling software",
           "quotes and invoices for trades",
         ],
+      },
+      headings: {
+        sectionsTitle: "What your tool can do.",
+        outcomesTitle: "Less admin, more time for your actual work.",
+        ctaTitle: "Let's talk about your tool.",
       },
       eyebrow: "Construction trades",
       titleLines: ["Your job-site software,", "built for your business."],

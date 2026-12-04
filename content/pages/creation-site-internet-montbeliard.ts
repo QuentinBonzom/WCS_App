@@ -12,9 +12,9 @@ export const creationSiteInternetMontbeliardContent: Localized<LocalLandingConte
           "à Montbéliard.",
         ],
         intro:
-          "WebCode Studio conçoit des sites internet sur mesure pour les entreprises, artisans, commerçants et indépendants du Pays de Montbéliard. Un site rapide, crédible et pensé pour transformer vos visiteurs en demandes de devis.",
+          "WebCode Studio conçoit des sites internet sur mesure pour les entreprises, artisans, commerçants et indépendants du Pays de Montbéliard. Un site rapide, crédible et pensé pour transformer vos visiteurs en demandes de devis, à partir de 690 €.",
         primaryCta: { label: "Demander un devis", href: "/contact" },
-        secondaryCta: { label: "Voir nos réalisations", href: "/projets" },
+        secondaryCta: { label: "Voir les tarifs", href: "/tarifs" },
       },
       value: {
         eyebrow: "Ce que vous obtenez",
@@ -222,9 +222,9 @@ export const creationSiteInternetMontbeliardContent: Localized<LocalLandingConte
         eyebrow: "Web studio · Montbéliard (Doubs, France)",
         titleLines: ["Website creation", "in Montbéliard."],
         intro:
-          "WebCode Studio designs custom websites for businesses, artisans and shops in the Montbéliard area. A fast, credible site built to turn visitors into quote requests.",
+          "WebCode Studio designs custom websites for businesses, artisans and shops in the Montbéliard area. A fast, credible site built to turn visitors into quote requests, from €690.",
         primaryCta: { label: "Request a quote", href: "/contact" },
-        secondaryCta: { label: "See our work", href: "/projets" },
+        secondaryCta: { label: "See pricing", href: "/tarifs" },
       },
       value: {
         eyebrow: "What you get",

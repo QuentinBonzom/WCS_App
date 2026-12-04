@@ -67,7 +67,7 @@ export const siteConfig = {
     "https://www.instagram.com/webcode_studio/",
     "https://share.google/DusAeXtFGhc6x0sCo",
   ],
-  /** Business hours, ajuste selon tes horaires réels. */
+  /** Business hours (confirmed by the owner, Dec 2026). */
   openingHours: [
     {
       days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
@@ -76,7 +76,7 @@ export const siteConfig = {
     },
   ],
   description:
-    "Studio web à Montbéliard spécialisé dans la création de sites internet rapides, applications mobiles, design UI/UX et référencement SEO.",
+    "Studio web à Montbéliard : création de sites internet, logiciels de gestion sur mesure et outils métier pour les entreprises et artisans du Pays de Montbéliard et du Nord Franche-Comté.",
   location: {
     city: "Montbéliard",
     department: "Doubs",
@@ -85,8 +85,8 @@ export const siteConfig = {
     /** Approximate coordinates of Montbéliard. No personal address is exposed. */
     geo: { latitude: 47.5108, longitude: 6.7985 },
   },
-  /** Broad served areas (international remote work) used for Organization schema. */
-  areas: ["France", "Suisse", "États-Unis"],
+  /** Broad served area (remote work) used for Organization schema; local first, see localAreas. */
+  areas: ["France"],
   /** Primary local service area around Montbéliard used for local pages & schema. */
   localAreas: [
     "Montbéliard",
@@ -107,7 +107,7 @@ export const siteConfig = {
 
 export const siteDescriptions: Record<Locale, string> = {
   fr: siteConfig.description,
-  en: "Web studio in Montbéliard specializing in fast websites, mobile applications, UI/UX design and SEO.",
+  en: "Web studio in Montbéliard building websites, custom management software and business tools for companies and tradespeople in northern Franche-Comté.",
 };
 
 export function absoluteUrl(path = "/") {
@@ -119,7 +119,7 @@ export const sharedKeywords = [
   "création site web",
   "création site internet",
   "développement web",
-  "application mobile",
+  "logiciel de gestion sur mesure",
   "design UI UX",
   "référencement SEO",
   "agence web Montbéliard",

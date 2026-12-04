@@ -23,71 +23,81 @@ export function SeoServicePage({ content, locale = "fr" }: SeoServicePageProps) 
     eyebrow,
     titleLines,
     intro,
-    primaryKeyword,
     proofPoints,
     sections,
     outcomes,
     serviceAreas,
     relatedLinks,
     faq,
+    headings,
   } = content;
   const common = getDictionary(locale).common;
   const copy = {
     fr: {
-      localSeo: "Référencement local",
-      searchPage: `Une page conçue pour la recherche “${primaryKeyword}”.`,
-      searchText:
-        "Le contenu explique clairement l’offre, le périmètre, les livrables et les bénéfices. C’est ce que Google et vos prospects doivent comprendre rapidement.",
-      localMesh: "Maillage local",
-      localSignals: `Des signaux cohérents autour de ${primaryKeyword}.`,
+      sectionsEyebrow: "Concrètement",
+      sectionsTitle: "Ce que nous construisons pour vous.",
+      sectionsText:
+        "Chaque point est cadré avec vous, à partir de votre activité et de vos priorités, puis chiffré noir sur blanc dans le devis.",
+      localEyebrow: "Proximité",
+      localTitle: "Un interlocuteur dans le Nord Franche-Comté.",
       localText:
-        "Google doit comprendre la zone visée, les pages importantes et le lien entre votre site, vos services et votre présence locale.",
-      area: "Zone travaillée",
-      expected: "Résultats attendus",
-      usefulBeforeBeautiful: "Un site utile avant d’être simplement beau.",
+        "Rendez-vous sur place dans le Pays de Montbéliard et le Territoire de Belfort, puis suivi à distance. Vous trouverez aussi ci-dessous nos autres services.",
+      area: "Secteur d’intervention",
+      expected: "Ce que ça change",
+      outcomesTitle: "Un site utile avant d’être simplement beau.",
+      seePricing: "Voir les tarifs",
     },
     en: {
-      localSeo: "Local SEO",
-      searchPage: `A page designed for the search “${primaryKeyword}”.`,
-      searchText:
-        "The content clearly explains the offer, scope, deliverables and benefits. This is what Google and your prospects need to understand quickly.",
-      localMesh: "Local linking",
-      localSignals: `Consistent signals around ${primaryKeyword}.`,
+      sectionsEyebrow: "In practice",
+      sectionsTitle: "What we build for you.",
+      sectionsText:
+        "Every item is scoped with you, based on your business and your priorities, then priced in black and white in the quote.",
+      localEyebrow: "Close to you",
+      localTitle: "A contact in northern Franche-Comté.",
       localText:
-        "Google needs to understand the target area, key pages and the link between your website, services and local presence.",
-      area: "Target area",
-      expected: "Expected results",
-      usefulBeforeBeautiful: "A useful website before a simply beautiful one.",
+        "On-site meetings around Montbéliard and Belfort, then remote follow-up. Our other services are listed below.",
+      area: "Service area",
+      expected: "What changes",
+      outcomesTitle: "A useful website before a simply beautiful one.",
+      seePricing: "See pricing",
     },
   }[locale];
 
   return (
     <main>
-      <header className="bg-fog px-6 pb-24 pt-40 text-center">
-        <Reveal>
+      <header className="bg-fog px-6 pb-20 pt-32 text-center md:pb-24 md:pt-40">
+        <div>
           <span className="mb-3 block text-2xl font-semibold tracking-tight text-azure">
             {eyebrow}
           </span>
-          <h1 className="mx-auto max-w-5xl text-[clamp(44px,8vw,88px)] font-bold leading-[1.04] tracking-[-0.022em]">
+          <h1 className="mx-auto max-w-5xl text-[clamp(36px,8vw,88px)] font-bold leading-[1.04] tracking-[-0.022em]">
             {titleLines.map((line, index) => (
               <Fragment key={line}>
-                {index > 0 && <br />}
+                {index > 0 && (<>{" "}<br /></>)}
                 {line}
               </Fragment>
             ))}
           </h1>
-          <p className="mx-auto mt-6 max-w-2xl text-xl font-light leading-relaxed text-graphite">
+          <p className="mx-auto mt-6 max-w-2xl text-lg font-light leading-relaxed text-graphite md:text-xl">
             {intro}
           </p>
-          <Magnetic className="mt-8">
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
+            <Magnetic>
+              <Link
+                href={localizeHref("/contact", locale)}
+                className="inline-flex rounded-full bg-azure px-6 py-3 text-xl text-white transition-colors hover:bg-[#0077ed]"
+              >
+                {common.requestQuote}
+              </Link>
+            </Magnetic>
             <Link
-              href={localizeHref("/contact", locale)}
-              className="inline-flex rounded-full bg-azure px-6 py-3 text-xl text-white transition-colors hover:bg-[#0077ed]"
+              href={localizeHref("/tarifs", locale)}
+              className="text-lg text-cobalt hover:underline"
             >
-              {common.requestQuote}
+              {copy.seePricing} ›
             </Link>
-          </Magnetic>
-        </Reveal>
+          </div>
+        </div>
       </header>
 
       <section className="bg-snow px-6 py-20">
@@ -105,13 +115,13 @@ export function SeoServicePage({ content, locale = "fr" }: SeoServicePageProps) 
         <div className="mx-auto grid max-w-[1200px] grid-cols-1 gap-14 lg:grid-cols-[0.9fr_1.1fr]">
           <Reveal className="lg:sticky lg:top-32 lg:self-start">
             <span className="mb-3 block text-2xl font-semibold tracking-tight text-azure">
-              {copy.localSeo}
+              {copy.sectionsEyebrow}
             </span>
             <h2 className="text-[clamp(32px,4.5vw,48px)] font-bold leading-[1.1] tracking-[-0.016em]">
-              {copy.searchPage}
+              {headings?.sectionsTitle ?? copy.sectionsTitle}
             </h2>
             <p className="mt-5 text-xl font-light leading-relaxed text-graphite">
-              {copy.searchText}
+              {copy.sectionsText}
             </p>
           </Reveal>
 
@@ -137,10 +147,10 @@ export function SeoServicePage({ content, locale = "fr" }: SeoServicePageProps) 
           <div className="mx-auto grid max-w-[1200px] grid-cols-1 gap-14 lg:grid-cols-[0.9fr_1.1fr]">
             <Reveal>
               <span className="mb-3 block text-2xl font-semibold tracking-tight text-azure">
-                {copy.localMesh}
+                {copy.localEyebrow}
               </span>
               <h2 className="text-[clamp(32px,4.5vw,48px)] font-bold leading-[1.1] tracking-[-0.016em]">
-                {copy.localSignals}
+                {copy.localTitle}
               </h2>
               <p className="mt-5 text-xl font-light leading-relaxed text-graphite">
                 {copy.localText}
@@ -202,7 +212,7 @@ export function SeoServicePage({ content, locale = "fr" }: SeoServicePageProps) 
               {copy.expected}
             </span>
             <h2 className="text-[clamp(32px,4.5vw,48px)] font-bold leading-[1.1] tracking-[-0.016em]">
-              {copy.usefulBeforeBeautiful}
+              {headings?.outcomesTitle ?? copy.outcomesTitle}
             </h2>
           </Reveal>
 
@@ -255,7 +265,7 @@ export function SeoServicePage({ content, locale = "fr" }: SeoServicePageProps) 
             {common.projectCtaEyebrow}
           </span>
           <h2 className="text-[clamp(48px,9vw,88px)] font-bold leading-[1.04] tracking-[-0.022em]">
-            {common.projectCtaTitle}
+            {headings?.ctaTitle ?? common.projectCtaTitle}
           </h2>
           <p className="mx-auto mt-5 max-w-xl text-xl font-light text-graphite">
             {common.projectCtaText}

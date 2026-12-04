@@ -53,7 +53,7 @@ export const homeContent = {
     aboutEyebrow: "Expertise confirmée",
     aboutTitle: "Vos idées, en réalité digitale.",
     aboutText:
-      "Développeur passionné, je crée des expériences web modernes et des applications mobiles sur mesure pour donner vie à vos projets.",
+      "Développeur passionné, je crée des sites web modernes, des logiciels de gestion et des applications sur mesure pour donner vie à vos projets.",
     bullets: [
       "Design responsive",
       "Performance optimisée",
@@ -111,7 +111,7 @@ export const homeContent = {
     aboutEyebrow: "Proven expertise",
     aboutTitle: "Your ideas, shipped as digital products.",
     aboutText:
-      "As a passionate developer, I create modern web experiences and custom mobile applications to bring your projects to life.",
+      "As a passionate developer, I build modern websites, management software and custom applications to bring your projects to life.",
     bullets: [
       "Responsive design",
       "Optimized performance",

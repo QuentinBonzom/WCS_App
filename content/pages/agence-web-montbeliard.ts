@@ -7,7 +7,7 @@ export const agenceWebMontbeliardContent: Localized<ServiceLandingContent> = {
     eyebrow: "Agence web · Montbéliard (Doubs)",
     titleLines: ["Agence web", "à Montbéliard."],
     intro:
-      "WebCode Studio accompagne les entreprises de Montbéliard et du secteur Belfort-Montbéliard dans la création, la refonte et l'optimisation de leur présence digitale : site internet, application mobile, UI/UX et SEO.",
+      "WebCode Studio accompagne les entreprises de Montbéliard et du secteur Belfort-Montbéliard dans la création, la refonte et l'optimisation de leur présence digitale : site internet, logiciel de gestion sur mesure, application, UI/UX et SEO.",
     primaryKeyword: "agence web Montbéliard",
     proofPoints: [
       "Un interlocuteur technique capable de cadrer, concevoir, développer et optimiser votre présence digitale.",

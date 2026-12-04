@@ -58,7 +58,7 @@ export function baseJsonLd(locale: Locale = defaultLocale) {
         telephone: siteConfig.phone,
         sameAs: siteConfig.sameAs,
         description: siteDescriptions[locale],
-        priceRange: "€€",
+        priceRange: locale === "en" ? "From €690" : "À partir de 690 €",
         openingHoursSpecification: siteConfig.openingHours.map((spec) => ({
           "@type": "OpeningHoursSpecification",
           dayOfWeek: spec.days,
@@ -119,9 +119,9 @@ export function baseJsonLd(locale: Locale = defaultLocale) {
       },
       {
         "@type": "WebSite",
-        "@id": absoluteUrl("#website"),
+        "@id": absoluteUrl(localizedPath("/", locale).replace(/\/?$/, "/") + "#website"),
         name: siteConfig.name,
-        url: siteConfig.url,
+        url: absoluteUrl(localizedPath("/", locale)),
         inLanguage: locale,
         publisher: {
           "@id": organizationId,
@@ -132,7 +132,6 @@ export function baseJsonLd(locale: Locale = defaultLocale) {
 }
 
 export function servicesJsonLd(locale: Locale = defaultLocale) {
-  const page = getSeoPage("services", locale);
   const services = seoServicesByLocale[locale];
 
   return {
@@ -161,7 +160,7 @@ export function servicesJsonLd(locale: Locale = defaultLocale) {
               "@id": absoluteUrl("#organization"),
             },
             areaServed: siteConfig.areas,
-            url: absoluteUrl(localizedPath(page.path, locale)),
+            url: absoluteUrl(localizedPath(service.path, locale)),
           },
         })),
       },

@@ -9,7 +9,6 @@ import {
   type ParallaxProject,
 } from "@/components/sections/hero-parallax";
 import {
-  breadcrumbJsonLd,
   buildPageMetadata,
   getSeoPage,
 } from "@/lib/seo";
@@ -99,13 +98,6 @@ export function HomePage({ locale = "fr" }: { locale?: Locale }) {
 
   return (
     <main>
-      <JsonLd
-        data={breadcrumbJsonLd(
-          [{ name: locale === "fr" ? "Accueil" : "Home", path: "/" }],
-          locale,
-        )}
-      />
-
       {/* HERO: 3D parallax of client projects */}
       <HeroParallax
         projects={buildParallaxProjects(locale)}

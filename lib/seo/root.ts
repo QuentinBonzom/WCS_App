@@ -1,5 +1,10 @@
 import type { Metadata } from "next";
-import { defaultLocale, localizedPath, type Locale } from "@/lib/i18n";
+import {
+  defaultLocale,
+  indexedLocales,
+  localizedPath,
+  type Locale,
+} from "@/lib/i18n";
 import { absoluteUrl, siteConfig, siteDescriptions } from "./site";
 import { getSeoPage } from "./pages";
 import { buildPageMetadata } from "./metadata";
@@ -13,6 +18,7 @@ function canonical(path: string) {
  * `/` and `/en` each advertise their own canonical, description and OG locale.
  */
 export function buildRootMetadata(locale: Locale = defaultLocale): Metadata {
+  const isIndexed = (indexedLocales as readonly Locale[]).includes(locale);
   const home = getSeoPage("home", locale);
   const homeMeta = buildPageMetadata(home, locale);
 
@@ -28,14 +34,17 @@ export function buildRootMetadata(locale: Locale = defaultLocale): Metadata {
     creator: siteConfig.name,
     publisher: siteConfig.name,
     category: "technology",
-    classification: "Agence web, développement web, application mobile, SEO",
+    classification:
+      locale === "en"
+        ? "Web studio, websites, custom management software, SEO"
+        : "Studio web, sites internet, logiciel de gestion sur mesure, SEO",
     referrer: "origin-when-cross-origin",
     formatDetection: { email: false, address: false, telephone: false },
     robots: {
-      index: true,
+      index: isIndexed,
       follow: true,
       googleBot: {
-        index: true,
+        index: isIndexed,
         follow: true,
         "max-image-preview": "large",
         "max-snippet": -1,
@@ -46,7 +55,6 @@ export function buildRootMetadata(locale: Locale = defaultLocale): Metadata {
       canonical: canonical(localizedPath("/", locale)),
       languages: {
         fr: canonical("/"),
-        en: canonical("/en"),
         "x-default": canonical("/"),
       },
     },

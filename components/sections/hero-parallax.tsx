@@ -95,6 +95,7 @@ export function HeroParallax({
         <motion.div className="mb-6 flex flex-row-reverse space-x-6 space-x-reverse sm:mb-16 sm:space-x-16">
           {firstRow.map((project, i) => (
             <ProjectCard
+              eager={i < 2}
               project={project}
               translate={translateX}
               visitLabel={copy.visitLabel}
@@ -175,10 +176,13 @@ function ProjectCard({
   project,
   translate,
   visitLabel,
+  eager = false,
 }: {
   project: ParallaxProject;
   translate: MotionValue<number>;
   visitLabel: string;
+  /** first visible cards: one of them is the home page LCP element */
+  eager?: boolean;
 }) {
   return (
     <motion.div
@@ -197,7 +201,8 @@ function ProjectCard({
           src={project.thumbnail}
           height={600}
           width={600}
-          loading="lazy"
+          loading={eager ? "eager" : "lazy"}
+          fetchPriority={eager ? "high" : undefined}
           className="absolute inset-0 h-full w-full object-cover object-left-top"
           alt={
             project.tagline

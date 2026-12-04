@@ -37,6 +37,12 @@ export type ServiceLandingContent = {
   serviceAreas?: string[];
   relatedLinks?: RelatedLink[];
   faq: FaqItem[];
+  /** optional per-page section headings; sensible website-oriented defaults otherwise */
+  headings?: {
+    sectionsTitle?: string;
+    outcomesTitle?: string;
+    ctaTitle?: string;
+  };
 };
 
 /**

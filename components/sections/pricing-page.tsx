@@ -34,15 +34,15 @@ export function PricingPage({ locale = "fr" }: { locale?: Locale }) {
       />
 
       {/* HEADER */}
-      <header className="bg-fog px-6 pb-24 pt-40 text-center">
-        <Reveal>
+      <header className="bg-fog px-6 pb-20 pt-32 text-center md:pb-24 md:pt-40">
+        <div>
           <span className="mb-3 block text-2xl font-semibold tracking-tight text-cobalt">
             {t.eyebrow}
           </span>
           <h1 className="mx-auto max-w-4xl text-[clamp(44px,8vw,88px)] font-bold leading-[1.04] tracking-[-0.022em]">
             {t.titleLines.map((line, index) => (
               <Fragment key={line}>
-                {index > 0 && <br />}
+                {index > 0 && (<>{" "}<br /></>)}
                 {line}
               </Fragment>
             ))}
@@ -50,7 +50,7 @@ export function PricingPage({ locale = "fr" }: { locale?: Locale }) {
           <p className="mx-auto mt-6 max-w-2xl text-xl font-light leading-relaxed text-graphite">
             {t.intro}
           </p>
-        </Reveal>
+        </div>
       </header>
 
       {/* PRICING GRID */}

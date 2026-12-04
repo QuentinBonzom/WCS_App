@@ -15,6 +15,11 @@ export const applicationsMetierMontbeliardContent: Localized<ServiceLandingConte
           "développeur logiciel Montbéliard",
         ],
       },
+      headings: {
+        sectionsTitle: "Ce que votre outil peut faire.",
+        outcomesTitle: "Moins d'administratif, plus de temps pour votre métier.",
+        ctaTitle: "Parlons de votre outil.",
+      },
       eyebrow: "Logiciel de gestion sur mesure",
       titleLines: ["Votre logiciel de gestion,", "taillé pour votre entreprise."],
       intro:
@@ -137,6 +142,11 @@ export const applicationsMetierMontbeliardContent: Localized<ServiceLandingConte
           "internal company tool",
           "web application developer Montbéliard",
         ],
+      },
+      headings: {
+        sectionsTitle: "What your tool can do.",
+        outcomesTitle: "Less admin, more time for your actual work.",
+        ctaTitle: "Let's talk about your tool.",
       },
       eyebrow: "Custom management software",
       titleLines: ["Your management software,", "built around your business."],

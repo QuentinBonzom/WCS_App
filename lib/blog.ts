@@ -22,6 +22,7 @@ export type BlogPost = {
   category: string;
   datePublished: string; // ISO date
   dateModified?: string; // ISO date
+  /** computed from the body by `withReadingTime`; the literal in each post is ignored */
   readingMinutes: number;
   content: ContentBlock[];
 };
@@ -44,6 +45,7 @@ export const blogPosts: BlogPost[] = [
     ],
     category: "Guide",
     datePublished: "2026-06-16",
+    dateModified: "2026-12-04",
     readingMinutes: 7,
     content: [
       {
@@ -82,7 +84,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "ul",
         items: [
-          "Une [fiche Google Business Profile](/blog/seo-local-par-ou-commencer) complète et à jour : c'est le facteur n°1 du référencement local.",
+          "Une [fiche Google Business Profile](/blog/seo-local-par-ou-commencer) complète et à jour : c'est le point de départ du référencement local, et l'un de ses leviers les plus importants.",
           "Des pages dédiées à vos services et à votre zone géographique, avec un contenu précis et utile.",
           "Des avis clients réels, réguliers et authentiques, qui renforcent la confiance et le classement.",
         ],
@@ -97,7 +99,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Depuis plusieurs années, Google intègre la vitesse et la stabilité d'affichage (les Core Web Vitals) dans son classement. Un site lent perd des visiteurs avant même d'avoir convaincu : plus de la moitié des internautes quittent une page qui met plus de trois secondes à charger. Concrètement, un site moderne doit :",
+        text: "Depuis plusieurs années, Google intègre la vitesse et la stabilité d'affichage (les Core Web Vitals) dans son classement. Un site lent perd des visiteurs avant même d'avoir convaincu, surtout sur mobile, où chaque seconde d'attente se paie. Concrètement, un site moderne doit :",
       },
       {
         type: "ul",
@@ -154,6 +156,7 @@ export const blogPosts: BlogPost[] = [
     ],
     category: "Conseils",
     datePublished: "2026-06-12",
+    dateModified: "2026-12-04",
     readingMinutes: 6,
     content: [
       {
@@ -180,19 +183,23 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "h2",
-        text: "Les grandes fourchettes du marché",
+        text: "Des prix concrets : nos tarifs de départ",
       },
       {
         type: "p",
-        text: "À titre indicatif, voici les ordres de grandeur que l'on observe sur le marché français en 2026. Ce sont des repères, pas des devis : seul un cahier des charges permet de chiffrer précisément.",
+        text: "Plutôt que des fourchettes de marché invérifiables, voici nos propres prix de départ, ceux qui figurent sur notre [page Tarifs](/tarifs). Le montant final dépend du périmètre et figure noir sur blanc dans le devis, gratuit et sans engagement.",
       },
       {
         type: "ul",
         items: [
-          "Site vitrine professionnel sur mesure : l'investissement le plus courant pour une PME, un artisan ou un indépendant.",
-          "Site e-commerce : plus élevé, car il intègre catalogue, paiement, gestion des commandes et logistique.",
-          "Application web ou mobile sur mesure : le budget le plus important, proportionnel à la complexité fonctionnelle.",
+          "Site vitrine : à partir de 690 €. Jusqu'à 3 pages, un formulaire de contact, un design soigné sur mobile et un référencement naturel de base.",
+          "Site sur mesure : à partir de 990 €. Design personnalisé, nombre de pages adapté à votre offre, SEO local poussé avec des pages ciblées.",
+          "Application ou outil métier : sur devis, à partir de 1 500 €. Prise de rendez-vous, suivi de dossiers, devis et factures, tableaux de bord.",
         ],
+      },
+      {
+        type: "p",
+        text: "Le nom de domaine et l'hébergement sont abordés dans le devis : leur coût annuel est indiqué à part. Le suivi après la mise en ligne (mises à jour, sauvegardes, évolutions) est proposé en option.",
       },
       {
         type: "h2",
@@ -314,6 +321,7 @@ export const blogPosts: BlogPost[] = [
     ],
     category: "Guide",
     datePublished: "2026-09-02",
+    dateModified: "2026-12-04",
     readingMinutes: 6,
     content: [
       {
@@ -326,7 +334,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "La vitesse est un critère direct de classement Google et, surtout, de conversion : au-delà de trois secondes de chargement, une part importante des visiteurs abandonne. Si votre site s'appuie sur un [thème lourd](/blog/nextjs-vs-wordpress-site-entreprise-2026) bourré d'extensions, ou si les images ne sont pas optimisées, la refonte permet de repartir sur un socle léger et rapide.",
+        text: "La vitesse compte pour Google et, surtout, pour vos visiteurs : sur mobile, une page qui tarde à s'afficher fait partir les prospects avant qu'ils aient lu votre offre. Si votre site s'appuie sur un [thème lourd](/blog/nextjs-vs-wordpress-site-entreprise-2026) bourré d'extensions, ou si les images ne sont pas optimisées, la refonte permet de repartir sur un socle léger et rapide.",
       },
       {
         type: "h2",
@@ -562,6 +570,7 @@ export const blogPosts: BlogPost[] = [
     ],
     category: "Guide",
     datePublished: "2026-09-09",
+    dateModified: "2026-12-04",
     readingMinutes: 6,
     content: [
       {
@@ -611,7 +620,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Un site vitrine d'artisan bien fait se met en ligne en quelques semaines, à partir de quelques centaines d'euros. L'important n'est pas le prix le plus bas mais le retour : un seul chantier gagné grâce au site le rentabilise souvent. [Nos tarifs de départ sont publics](/tarifs) et le devis est gratuit.",
+        text: "Un site vitrine d'artisan bien fait se met en ligne en quelques semaines, à partir de 690 € chez WebCode Studio. L'important n'est pas le prix le plus bas mais le retour : un seul chantier gagné grâce au site le rentabilise souvent. [Nos tarifs de départ sont publics](/tarifs) et le devis est gratuit.",
       },
       {
         type: "p",
@@ -986,6 +995,7 @@ export const blogPosts: BlogPost[] = [
     ],
     category: "Guide",
     datePublished: "2026-11-30",
+    dateModified: "2026-12-04",
     readingMinutes: 6,
     content: [
       {
@@ -1056,7 +1066,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Si un logiciel existant couvre déjà bien votre besoin, c'est souvent la solution la plus simple, et on vous le dira. Le sur mesure devient pertinent quand votre métier a des règles particulières, quand vous empilez plusieurs abonnements qui ne communiquent pas, ou quand vos équipes ont besoin d'une interface très simple. C'est par exemple le cas de nombreux artisans du bâtiment, pour qui nous créons des [logiciels de gestion de chantier](/logiciel-gestion-chantier-artisan).",
+        text: "Si un logiciel existant couvre déjà bien votre besoin, c'est souvent la solution la plus simple, et on vous le dira. Le sur mesure devient pertinent quand votre métier a des règles particulières, quand vous empilez plusieurs abonnements qui ne communiquent pas, ou quand vos équipes ont besoin d'une interface très simple. C'est souvent le cas dans le bâtiment, et c'est pour cela que nous proposons des [logiciels de gestion de chantier](/logiciel-gestion-chantier-artisan) pensés pour les artisans.",
       },
       {
         type: "h2",
@@ -1096,6 +1106,7 @@ const blogPostsEn: BlogPost[] = [
     ],
     category: "Guide",
     datePublished: "2026-06-16",
+    dateModified: "2026-12-04",
     readingMinutes: 7,
     content: [
       {
@@ -1134,7 +1145,7 @@ const blogPostsEn: BlogPost[] = [
       {
         type: "ul",
         items: [
-          "A complete and up-to-date [Google Business Profile](/blog/seo-local-par-ou-commencer): this is the number one local SEO factor.",
+          "A complete and up-to-date [Google Business Profile](/blog/seo-local-par-ou-commencer): it is the starting point of local SEO and one of its most important levers.",
           "Dedicated pages for your services and geographic area, with precise and useful content.",
           "Real, regular and authentic customer reviews, which strengthen trust and ranking.",
         ],
@@ -1206,6 +1217,7 @@ const blogPostsEn: BlogPost[] = [
     ],
     category: "Advice",
     datePublished: "2026-06-12",
+    dateModified: "2026-12-04",
     readingMinutes: 6,
     content: [
       {
@@ -1232,19 +1244,23 @@ const blogPostsEn: BlogPost[] = [
       },
       {
         type: "h2",
-        text: "Typical market ranges",
+        text: "Concrete prices: our starting rates",
       },
       {
         type: "p",
-        text: "As a guideline, here are the broad ranges seen on the French market in 2026. They are benchmarks, not quotes: only a clear scope can produce an accurate price.",
+        text: "Rather than unverifiable market ranges, here are our own starting prices, the ones shown on our [Pricing page](/tarifs). The final amount depends on the scope and is written in black and white in the quote, free and without commitment.",
       },
       {
         type: "ul",
         items: [
-          "Custom professional showcase website: the most common investment for an SME, artisan or independent business.",
-          "E-commerce website: higher, because it includes catalog, payment, order management and logistics.",
-          "Custom web or mobile application: the largest budget, proportional to functional complexity.",
+          "Showcase website: from €690. Up to 3 pages, a contact form, a design that works well on mobile and basic SEO.",
+          "Custom website: from €990. Custom design, a number of pages suited to your offer, advanced local SEO with targeted pages.",
+          "Business application or tool: on quote, from €1,500. Online booking, case tracking, quotes and invoices, dashboards.",
         ],
+      },
+      {
+        type: "p",
+        text: "The domain name and hosting are covered in the quote, with their yearly cost shown separately. Support after launch (updates, backups, improvements) is offered as an option.",
       },
       {
         type: "h2",
@@ -1365,6 +1381,7 @@ const blogPostsEn: BlogPost[] = [
     ],
     category: "Guide",
     datePublished: "2026-09-02",
+    dateModified: "2026-12-04",
     readingMinutes: 6,
     content: [
       {
@@ -1377,7 +1394,7 @@ const blogPostsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Speed is a direct Google ranking factor and, above all, a conversion factor: beyond three seconds of loading, a large share of visitors leave. If your site relies on a [heavy theme](/blog/nextjs-vs-wordpress-site-entreprise-2026) stuffed with plugins, or if images aren't optimized, a redesign lets you start over on a light, fast base.",
+        text: "Speed matters to Google and, above all, to your visitors: on mobile, a page that is slow to appear sends prospects away before they read your offer. If your site relies on a [heavy theme](/blog/nextjs-vs-wordpress-site-entreprise-2026) stuffed with plugins, or if images aren't optimized, a redesign lets you start over on a light, fast base.",
       },
       {
         type: "h2",
@@ -1611,6 +1628,7 @@ const blogPostsEn: BlogPost[] = [
     ],
     category: "Guide",
     datePublished: "2026-09-09",
+    dateModified: "2026-12-04",
     readingMinutes: 6,
     content: [
       {
@@ -1660,7 +1678,7 @@ const blogPostsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "A well-built tradesperson's showcase site goes online in a few weeks, from a few hundred euros. What matters is not the lowest price but the return: a single job won thanks to the site often pays for it. [Our starting prices are public](/tarifs) and the quote is free.",
+        text: "A well-built tradesperson's showcase site goes online in a few weeks, from €690 at WebCode Studio. What matters is not the lowest price but the return: a single job won thanks to the site often pays for it. [Our starting prices are public](/tarifs) and the quote is free.",
       },
       {
         type: "p",
@@ -2032,6 +2050,7 @@ const blogPostsEn: BlogPost[] = [
     ],
     category: "Guide",
     datePublished: "2026-11-30",
+    dateModified: "2026-12-04",
     readingMinutes: 6,
     content: [
       {
@@ -2102,7 +2121,7 @@ const blogPostsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If existing software already covers your needs well, it is often the simplest option, and we will tell you so. Custom becomes relevant when your trade has specific rules, when you stack several subscriptions that do not communicate, or when your teams need a very simple interface. That is the case for many construction tradespeople, for whom we build [job-site management software](/logiciel-gestion-chantier-artisan).",
+        text: "If existing software already covers your needs well, it is often the simplest option, and we will tell you so. Custom becomes relevant when your trade has specific rules, when you stack several subscriptions that do not communicate, or when your teams need a very simple interface. This is often the case in construction, which is why we offer [job-site management software](/logiciel-gestion-chantier-artisan) designed for tradespeople.",
       },
       {
         type: "h2",
@@ -2125,9 +2144,34 @@ const blogPostsEn: BlogPost[] = [
   },
 ];
 
+/** Words per minute used for the displayed reading time. */
+const WORDS_PER_MINUTE = 200;
+
+function countWords(text: string) {
+  // Inline links count as their label only.
+  return text.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").split(/\s+/).filter(Boolean)
+    .length;
+}
+
+/** Reading time derived from the real body length, never hand-typed. */
+function withReadingTime(post: BlogPost): BlogPost {
+  const words = post.content.reduce(
+    (total, block) =>
+      total +
+      (block.type === "ul"
+        ? block.items.reduce((sum, item) => sum + countWords(item), 0)
+        : countWords(block.text)),
+    0,
+  );
+  return {
+    ...post,
+    readingMinutes: Math.max(1, Math.round(words / WORDS_PER_MINUTE)),
+  };
+}
+
 const blogPostsByLocale: Record<Locale, BlogPost[]> = {
-  fr: blogPosts,
-  en: blogPostsEn,
+  fr: blogPosts.map(withReadingTime),
+  en: blogPostsEn.map(withReadingTime),
 };
 
 export type RelatedReadingLink = { label: string; href: string };

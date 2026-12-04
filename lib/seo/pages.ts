@@ -5,9 +5,9 @@ import { sharedKeywords, type SeoPage } from "./site";
 export const seoPages = {
   home: {
     path: "/",
-    title: "Studio web à Montbéliard · Sites, applications & outils métier",
+    title: "Studio web à Montbéliard · Sites et logiciels sur mesure",
     description:
-      "WebCode Studio, studio web à Montbéliard : sites internet, applications et outils métier sur mesure pour les entreprises et artisans du Doubs et du Nord Franche-Comté. Devis sous 24h.",
+      "Studio web à Montbéliard : sites internet et logiciels de gestion sur mesure pour les entreprises et artisans du Nord Franche-Comté. Devis gratuit sous 24h.",
     keywords: [
       "agence web Montbéliard",
       "création site internet Montbéliard",
@@ -23,9 +23,9 @@ export const seoPages = {
   },
   services: {
     path: "/services",
-    title: "Services web, mobile, UI/UX et SEO",
+    title: "Sites, logiciels sur mesure, UI/UX et SEO",
     description:
-      "Développement de sites web performants, applications mobiles iOS et Android, design UI/UX, optimisation SEO, maintenance et accompagnement digital complet.",
+      "Sites internet performants, logiciels de gestion et outils métier sur mesure, applications, design UI/UX, référencement SEO et maintenance, à Montbéliard.",
     keywords: [
       ...sharedKeywords,
       "développement application mobile",
@@ -56,7 +56,7 @@ export const seoPages = {
     path: "/contact",
     title: "Contact et devis pour votre projet web",
     description:
-      "Contactez WebCode Studio pour créer votre site web, application mobile ou refonte digitale. Consultation gratuite, devis personnalisé et réponse sous 24h.",
+      "Contactez WebCode Studio pour un site internet, un logiciel de gestion sur mesure ou une refonte. Premier échange gratuit, devis personnalisé, réponse sous 24h.",
     keywords: [
       ...sharedKeywords,
       "devis site web",
@@ -86,7 +86,7 @@ export const seoPages = {
     path: "/creation-site-internet-montbeliard",
     title: "Création de site internet à Montbéliard",
     description:
-      "Création de site internet à Montbéliard : sites vitrines et sites sur mesure pour les entreprises et artisans du Doubs. Design premium, SEO local, devis sous 24h.",
+      "Création de site internet à Montbéliard : sites vitrines dès 690 € et sites sur mesure pour entreprises et artisans du Doubs. SEO local, devis sous 24h.",
     keywords: [
       ...sharedKeywords,
       "création site internet Montbéliard",
@@ -107,7 +107,7 @@ export const seoPages = {
     path: "/refonte-site-internet-montbeliard",
     title: "Refonte de site internet à Montbéliard",
     description:
-      "Refonte de site internet à Montbéliard : nouveau design, performances, mobile et SEO pour votre site existant, sans casser votre référencement. Audit et devis sous 24h.",
+      "Refonte de site internet à Montbéliard : nouveau design, vitesse, mobile et SEO, sans perdre votre référencement. Audit et devis sous 24h.",
     keywords: [
       ...sharedKeywords,
       "refonte site internet Montbéliard",
@@ -145,7 +145,7 @@ export const seoPages = {
     path: "/creation-site-vitrine",
     title: "Création de site vitrine professionnel",
     description:
-      "Création de site vitrine professionnel pour présenter votre activité, rassurer vos prospects et générer des contacts qualifiés avec un site rapide et optimisé SEO.",
+      "Site vitrine professionnel dès 690 € : présentez votre activité, rassurez vos prospects et recevez des demandes avec un site rapide et bien référencé.",
     keywords: [
       ...sharedKeywords,
       "création site vitrine",
@@ -160,9 +160,9 @@ export const seoPages = {
   },
   applicationsMetierMontbeliard: {
     path: "/applications-metier-montbeliard",
-    title: "Logiciel de gestion sur mesure pour entreprises à Montbéliard",
+    title: "Logiciel de gestion sur mesure pour entreprises",
     description:
-      "Création de logiciel de gestion sur mesure pour PME et artisans à Montbéliard : clients, devis-factures, planning, stocks, suivi de dossiers, tableaux de bord. Devis sous 24h.",
+      "Logiciel de gestion sur mesure pour PME et artisans : clients, devis et factures, planning, stocks, tableaux de bord. Dès 1 500 €, devis sous 24h.",
     keywords: [
       ...sharedKeywords,
       "logiciel de gestion sur mesure",
@@ -180,9 +180,9 @@ export const seoPages = {
   },
   logicielGestionChantierArtisan: {
     path: "/logiciel-gestion-chantier-artisan",
-    title: "Logiciel de gestion de chantier sur mesure pour artisans",
+    title: "Logiciel de chantier sur mesure pour artisans",
     description:
-      "Logiciel de gestion de chantier sur mesure pour artisans du bâtiment à Montbéliard et Belfort : devis, planning des équipes, suivi de chantier sur téléphone, facturation. Devis sous 24h.",
+      "Logiciel de chantier sur mesure pour artisans du bâtiment : devis, planning des équipes, suivi sur téléphone, facturation. Montbéliard, Belfort.",
     keywords: [
       ...sharedKeywords,
       "logiciel gestion de chantier artisan",
@@ -218,7 +218,7 @@ export const seoPages = {
     path: "/tarifs",
     title: "Tarifs : prix d'un site internet à Montbéliard",
     description:
-      "Combien coûte un site internet ? Tarifs de départ WebCode Studio : site vitrine à partir de 690 €, site sur mesure à partir de 990 €, application métier sur devis. Devis gratuit sous 24h.",
+      "Prix d'un site internet : site vitrine dès 690 €, site sur mesure dès 990 €, outil métier dès 1 500 €. Devis gratuit sous 24h à Montbéliard.",
     keywords: [
       ...sharedKeywords,
       "prix création site internet Montbéliard",
@@ -239,7 +239,7 @@ export const seoPagesByLocale = {
   en: {
     home: {
       path: "/",
-      title: "Web studio in Montbéliard · Websites, apps & business tools",
+      title: "Web studio in Montbéliard · Websites & custom software",
       description:
         "WebCode Studio, web studio in Montbéliard: custom websites, applications and business tools for companies and artisans across the Doubs and Nord Franche-Comté. Quote within 24h.",
       keywords: [
@@ -257,7 +257,7 @@ export const seoPagesByLocale = {
     },
     services: {
       path: "/services",
-      title: "Web, mobile, UI/UX and SEO services",
+      title: "Websites, custom software, UI/UX and SEO",
       description:
         "High-performing websites, iOS and Android mobile apps, UI/UX design, SEO optimization, maintenance and complete digital support.",
       keywords: [
@@ -380,7 +380,7 @@ export const seoPagesByLocale = {
     },
     applicationsMetierMontbeliard: {
       path: "/applications-metier-montbeliard",
-      title: "Custom management software for businesses in Montbéliard",
+      title: "Custom management software for businesses",
       description:
         "Custom management software for SMEs and trades in Montbéliard: clients, quotes and invoices, scheduling, stock, case tracking, dashboards. Quote within 24h.",
       keywords: [
@@ -396,7 +396,7 @@ export const seoPagesByLocale = {
     },
     logicielGestionChantierArtisan: {
       path: "/logiciel-gestion-chantier-artisan",
-      title: "Custom job-site management software for tradespeople",
+      title: "Custom job-site software for tradespeople",
       description:
         "Custom job-site management software for construction trades in Montbéliard and Belfort: quotes, crew scheduling, on-site job tracking from a phone, invoicing. Quote within 24h.",
       keywords: [
@@ -451,19 +451,19 @@ export type SeoPageKey = keyof typeof seoPages;
  * Bump a date only when that page's copy actually changes.
  */
 export const pageLastModified: Record<SeoPageKey, string> = {
-  home: "2026-09-03",
-  services: "2026-09-03",
-  projects: "2026-09-03",
-  contact: "2026-09-03",
-  blog: "2026-09-04",
-  creationSiteInternetMontbeliard: "2026-09-03",
-  refonteSiteInternetMontbeliard: "2026-09-03",
-  agenceWebMontbeliard: "2026-09-03",
-  creationSiteVitrine: "2026-09-03",
-  applicationsMetierMontbeliard: "2026-11-30",
-  logicielGestionChantierArtisan: "2026-11-30",
-  tarifs: "2026-09-08",
-  creationSiteInternetBelfort: "2026-09-28",
+  home: "2026-12-04",
+  services: "2026-12-04",
+  projects: "2026-11-30",
+  contact: "2026-12-04",
+  blog: "2026-12-04",
+  creationSiteInternetMontbeliard: "2026-12-04",
+  refonteSiteInternetMontbeliard: "2026-12-04",
+  agenceWebMontbeliard: "2026-12-04",
+  creationSiteVitrine: "2026-12-04",
+  applicationsMetierMontbeliard: "2026-12-04",
+  logicielGestionChantierArtisan: "2026-12-04",
+  tarifs: "2026-12-04",
+  creationSiteInternetBelfort: "2026-12-04",
 };
 
 export function getSeoPage(key: SeoPageKey, locale: Locale = defaultLocale) {

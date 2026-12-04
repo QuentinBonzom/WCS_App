@@ -33,7 +33,6 @@ export function buildPageMetadata(page: SeoPage, locale: Locale = defaultLocale)
       canonical: canonical(canonicalPath),
       languages: {
         fr: canonical(page.path),
-        en: canonical(localizedPath(page.path, "en")),
         "x-default": canonical(page.path),
       },
     },
@@ -90,7 +89,6 @@ export function buildPostMetadata(post: BlogPost, locale: Locale = defaultLocale
       canonical: canonical(canonicalPath),
       languages: {
         fr: canonical(path),
-        en: canonical(localizedPath(path, "en")),
         "x-default": canonical(path),
       },
     },

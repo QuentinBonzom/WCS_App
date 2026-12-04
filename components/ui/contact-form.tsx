@@ -8,7 +8,9 @@ const inputCls =
 
 const copy = {
   fr: {
-    honeypot: "Site web",
+    honeypot: "Laissez ce champ vide",
+    phone: "Téléphone (facultatif)",
+    phonePlaceholder: "Pour être rappelé",
     title: "Parlez-nous de votre projet",
     name: "Nom complet",
     namePlaceholder: "Jean Dupont",
@@ -33,7 +35,9 @@ const copy = {
       "Merci ! Votre message a bien été envoyé. Nous vous répondrons sous 24h.",
   },
   en: {
-    honeypot: "Website",
+    honeypot: "Leave this field empty",
+    phone: "Phone (optional)",
+    phonePlaceholder: "If you prefer a call back",
     title: "Tell us about your project",
     name: "Full name",
     namePlaceholder: "John Smith",
@@ -127,9 +131,11 @@ export function ContactForm({ locale = "fr" }: { locale?: Locale }) {
       aria-busy={status === "sending"}
       className="rounded-[28px] bg-snow p-12"
     >
+      {/* Spam trap: deliberately not named like a real field, so browser
+          autofill and assistants filling a prospect's details never hit it. */}
       <label className="absolute -left-[9999px]" aria-hidden="true">
         {t.honeypot}
-        <input type="text" name="website" tabIndex={-1} autoComplete="off" />
+        <input type="text" name="hp_trap" tabIndex={-1} autoComplete="off" />
       </label>
       <h2 className="mb-7 text-2xl font-semibold tracking-tight">
         {t.title}
@@ -162,6 +168,11 @@ export function ContactForm({ locale = "fr" }: { locale?: Locale }) {
           </select>
         </label>
       </div>
+
+      <label className="mt-4 flex flex-col gap-2">
+        <span className="text-sm text-graphite">{t.phone}</span>
+        <input className={inputCls} type="tel" name="phone" autoComplete="tel" placeholder={t.phonePlaceholder} />
+      </label>
 
       <label className="mt-4 flex flex-col gap-2">
         <span className="text-sm text-graphite">{t.message}</span>

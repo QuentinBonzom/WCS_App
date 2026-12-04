@@ -64,15 +64,15 @@ export function LocalLandingPage({
       />
 
       {/* HERO */}
-      <header className="bg-fog px-6 pb-24 pt-40 text-center">
-        <Reveal>
+      <header className="bg-fog px-6 pb-20 pt-32 text-center md:pb-24 md:pt-40">
+        <div>
           <span className="mb-3 block text-2xl font-semibold tracking-tight text-azure">
             {c.hero.eyebrow}
           </span>
           <h1 className="mx-auto max-w-4xl text-[clamp(40px,8vw,84px)] font-bold leading-[1.04] tracking-[-0.022em]">
             {c.hero.titleLines.map((line, i) => (
               <Fragment key={line}>
-                {i > 0 && <br />}
+                {i > 0 && (<>{" "}<br /></>)}
                 {line}
               </Fragment>
             ))}
@@ -96,7 +96,7 @@ export function LocalLandingPage({
               {c.hero.secondaryCta.label}
             </Link>
           </div>
-        </Reveal>
+        </div>
       </header>
 
       {/* VALUE PROPOSITION */}

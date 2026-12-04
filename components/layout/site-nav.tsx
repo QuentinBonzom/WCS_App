@@ -54,6 +54,7 @@ function SiteBrand({ locale }: { locale: Locale }) {
         width={1258}
         height={292}
         priority
+        sizes="(min-width: 1024px) 172px, (min-width: 640px) 155px, 138px"
         className="h-8 w-auto object-contain sm:h-9 lg:h-10"
       />
     </Link>

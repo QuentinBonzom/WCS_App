@@ -102,7 +102,7 @@ export const creationSiteInternetBelfortContent: Localized<LocalLandingContent> 
       work: {
         eyebrow: "Réalisations",
         heading: "Des sites pensés pour convertir.",
-        text: "Automobile, coiffure, industrie, services à domicile : nos réalisations couvrent des métiers variés, dont plusieurs entreprises de l'aire urbaine Belfort-Montbéliard.",
+        text: "Automobile, coiffure, industrie, services à domicile : nos réalisations couvrent des métiers variés, en France et à l'étranger, dont une entreprise de Montbéliard.",
         ctaLabel: "Voir toutes nos réalisations",
       },
       why: {
@@ -310,7 +310,7 @@ export const creationSiteInternetBelfortContent: Localized<LocalLandingContent> 
       work: {
         eyebrow: "Our work",
         heading: "Sites built to convert.",
-        text: "Automotive, hairdressing, industry, at-home services: our projects span many trades, including several businesses in the Belfort-Montbéliard area.",
+        text: "Automotive, hairdressing, industry, at-home services: our projects span many trades, in France and abroad, including a business in Montbéliard.",
         ctaLabel: "See all our work",
       },
       why: {

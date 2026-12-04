@@ -100,7 +100,7 @@ export const refonteSiteInternetMontbeliardContent: Localized<LocalLandingConten
       work: {
         eyebrow: "Réalisations",
         heading: "Des sites repris, livrés, suivis.",
-        text: "Sites vitrines, écosystèmes web et mobile et présences digitales techniques, dont des refontes de sites existants, pour des clients en France et à l'étranger.",
+        text: "Sites vitrines, écosystèmes web et mobile et présences digitales techniques, pour des clients en France et à l'étranger.",
         ctaLabel: "Voir toutes les réalisations",
       },
       why: {
@@ -298,7 +298,7 @@ export const refonteSiteInternetMontbeliardContent: Localized<LocalLandingConten
       work: {
         eyebrow: "Work",
         heading: "Sites taken over, delivered, followed up.",
-        text: "Showcase sites, web and mobile ecosystems and technical digital presences, including redesigns of existing sites, for clients in France and abroad.",
+        text: "Showcase sites, web and mobile ecosystems and technical digital presences, for clients in France and abroad.",
         ctaLabel: "See all projects",
       },
       why: {
