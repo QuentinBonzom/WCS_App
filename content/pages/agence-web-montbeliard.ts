@@ -4,80 +4,96 @@ export const agenceWebMontbeliardContent: Localized<ServiceLandingContent> = {
   fr: {
     serviceName: "Agence web à Montbéliard",
     serviceType: "Digital agency",
+    headings: {
+      sectionsTitle: "Agence, freelance ou studio : ce qui change pour vous.",
+      outcomesTitle: "Ce que vous gagnez avec un studio indépendant.",
+      ctaTitle: "Parlons de votre projet.",
+    },
     eyebrow: "Agence web · Montbéliard (Doubs)",
-    titleLines: ["Agence web", "à Montbéliard."],
+    titleLines: ["Agence web à Montbéliard :", "agence, freelance ou studio ?"],
     intro:
-      "WebCode Studio accompagne les entreprises de Montbéliard et du secteur Belfort-Montbéliard dans la création, la refonte et l'optimisation de leur présence digitale : site internet, logiciel de gestion sur mesure, application, UI/UX et SEO.",
+      "Vous cherchez une agence web à Montbéliard pour votre site ou votre outil de gestion ? Avant de choisir, il faut savoir qui fera vraiment le travail. WebCode Studio est un studio indépendant basé à Montbéliard : un seul interlocuteur, qui conçoit et développe lui-même votre projet, avec des tarifs publiés à l'avance.",
     primaryKeyword: "agence web Montbéliard",
     proofPoints: [
-      "Un interlocuteur technique capable de cadrer, concevoir, développer et optimiser votre présence digitale.",
-      "Une approche sur mesure : pas de modèle générique plaqué sur votre activité, mais une structure adaptée à vos objectifs.",
-      "Un suivi concret après la mise en ligne : performance, SEO, maintenance, ajouts de pages et amélioration continue.",
+      "La personne que vous rencontrez est celle qui conçoit et développe votre site : pas de commercial, pas de chef de projet, pas de sous-traitance.",
+      "Des tarifs affichés avant tout échange : site vitrine à partir de 690 €, outil métier à partir de 1 500 €.",
+      "Basé à Montbéliard : rendez-vous possible chez vous, dans le Pays de Montbéliard et autour de Belfort.",
     ],
     sections: [
       {
-        title: "Une stratégie avant la production",
-        text: "Le projet commence par vos objectifs : générer des demandes, présenter une expertise, recruter, vendre une prestation ou moderniser votre image. La structure du site découle de cette stratégie, pas d'un simple choix esthétique.",
+        title: "Une agence web classique",
+        text: "Une équipe avec plusieurs métiers : commercial, chef de projet, designer, développeurs. C'est utile pour les gros projets qui demandent beaucoup de monde en même temps. En contrepartie, vous parlez rarement à la personne qui fabrique votre site, et le prix intègre toute cette organisation.",
       },
       {
-        title: "Un niveau d'exécution premium",
-        text: "Design, développement, responsive, animations, performance et SEO sont traités ensemble. L'objectif est d'obtenir une expérience crédible et fluide, pas seulement une vitrine visuelle.",
+        title: "Un freelance",
+        text: "Une seule personne, souvent spécialisée (design, développement ou WordPress). Les tarifs sont plus légers et l'échange direct. Le point à vérifier : sait-il couvrir tout le projet (conception, développement, référencement, mise en ligne, suivi) ou faudra-t-il en faire intervenir un autre ?",
       },
       {
-        title: "Un partenaire pour les entreprises locales",
-        text: "Les requêtes locales comme agence web Montbéliard, création site internet Montbéliard ou développeur web Montbéliard demandent un contenu ciblé, une base technique propre et des signaux de confiance cohérents.",
+        title: "Un studio indépendant comme WebCode Studio",
+        text: "Le contact direct d'un freelance, avec un projet pris en charge de bout en bout : cadrage, design, développement, référencement local, mise en ligne et suivi. C'est le format adapté aux artisans, commerces, indépendants et PME qui veulent un site sérieux ou un outil métier sans le fonctionnement d'une grande agence.",
       },
       {
-        title: "Une vision long terme du site",
-        text: "Un bon site doit pouvoir évoluer : nouvelles pages services, cas clients, contenus SEO, suivi analytics, améliorations UX, automatisations ou connexion à des outils métier. La base est pensée pour ne pas bloquer ces évolutions.",
+        title: "Comment choisir",
+        text: "Posez trois questions à chaque prestataire : qui va réellement travailler sur mon projet ? Quel est le prix, et qu'est-ce qui est inclus ? Que se passe-t-il après la mise en ligne ? Les réponses vous diront vite si l'organisation correspond à votre projet.",
       },
     ],
     outcomes: [
-      "Clarifier votre positionnement avec une présence digitale plus professionnelle et cohérente.",
-      "Améliorer la visibilité locale sur les recherches liées à Montbéliard, Belfort et votre zone d'intervention.",
-      "Réduire la friction entre la visite du site et la prise de contact avec des messages et CTA mieux placés.",
-      "Garder un partenaire technique disponible pour faire évoluer le site après le lancement.",
+      "Un seul interlocuteur du premier rendez-vous à la mise en ligne, qui connaît votre projet en détail.",
+      "Un prix clair dès le départ, sans frais de structure d'agence.",
+      "Un site rapide, bien référencé sur Montbéliard et votre zone, et pensé pour recevoir des demandes.",
+      "Un suivi après le lancement : modifications, nouvelles pages, maintenance.",
     ],
     relatedLinks: [
       {
         href: "/creation-site-internet-montbeliard",
         label: "Création de site internet à Montbéliard",
         description:
-          "La page détaillée du service : types de sites, processus, zone d'intervention et approche tarifaire.",
+          "Les types de sites, le déroulé d'un projet et la zone d'intervention.",
       },
       {
-        href: "/creation-site-vitrine",
-        label: "Création de site vitrine",
+        href: "/tarifs",
+        label: "Nos tarifs",
         description:
-          "Le format le plus adapté pour présenter une activité locale et générer des demandes qualifiées.",
+          "Les prix d'un site vitrine, d'un site sur mesure ou d'un outil métier, affichés à l'avance.",
+      },
+      {
+        href: "/a-propos",
+        label: "Qui est derrière WebCode Studio",
+        description:
+          "Le parcours du fondateur et la façon dont le studio travaille.",
       },
       {
         href: "/projets",
         label: "Nos réalisations",
         description:
-          "Des exemples de sites et d'applications déjà livrés pour des clients en France et à l'étranger.",
+          "Des exemples de sites et d'applications déjà livrés.",
       },
     ],
     faq: [
       {
-        question: "Pourquoi choisir une agence web à Montbéliard ?",
+        question: "Quelle différence entre une agence web et un freelance ?",
         answer:
-          "Une agence locale comprend mieux le territoire, les attentes des entreprises régionales et les recherches autour de Montbéliard ou Belfort. Cela facilite aussi les échanges et le cadrage du projet.",
+          "Une agence réunit plusieurs personnes (commercial, chef de projet, designer, développeurs) ; un freelance travaille seul, souvent sur une spécialité. Un studio indépendant comme WebCode Studio se situe entre les deux : un seul interlocuteur, mais qui prend en charge tout le projet, de la conception au suivi.",
       },
       {
-        question: "WebCode Studio fait-il seulement des sites vitrines ?",
+        question: "Combien coûte un site internet à Montbéliard ?",
         answer:
-          "Non. Le studio intervient aussi sur les applications mobiles, interfaces UI/UX, refontes, optimisation SEO, maintenance et accompagnement digital selon les besoins du projet.",
+          "Chez WebCode Studio, un site vitrine démarre à 690 €, un site sur mesure avec SEO local poussé à partir de 990 €, et un outil métier sur mesure à partir de 1 500 €. Le détail est sur la page tarifs, et le devis précis est envoyé après un premier échange.",
       },
       {
         question: "Pouvez-vous reprendre un site existant ?",
         answer:
-          "Oui. Une refonte peut partir d'un site existant si l'objectif est de moderniser l'image, améliorer les performances, clarifier l'offre, corriger les bases SEO ou augmenter les conversions.",
+          "Oui. Une refonte peut partir de votre site actuel pour moderniser l'image, accélérer le chargement, clarifier l'offre ou corriger le référencement.",
+      },
+      {
+        question: "Travaillez-vous seulement à Montbéliard ?",
+        answer:
+          "Le studio est basé à Montbéliard et intervient en priorité dans le Pays de Montbéliard et autour de Belfort, où un rendez-vous sur place est possible. Les projets ailleurs en France se gèrent à distance.",
       },
       {
         question: "Comment se déroule le premier échange ?",
         answer:
-          "Le premier échange sert à comprendre votre activité, vos objectifs, votre cible, vos contraintes et vos délais. Ensuite, vous recevez une recommandation claire et un devis adapté au périmètre.",
+          "On parle de votre activité, de vos objectifs et de vos délais, par téléphone ou sur place. Vous recevez ensuite une recommandation claire et un devis.",
       },
     ],
   },

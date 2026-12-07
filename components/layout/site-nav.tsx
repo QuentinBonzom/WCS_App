@@ -11,6 +11,7 @@ import {
   BookOpen,
   Mail,
   Languages,
+  Phone,
 } from "lucide-react";
 import { NavBar } from "@/components/ui/tubelight-navbar";
 import { HamburgerMenuOverlay } from "@/components/ui/hamburger-menu-overlay";
@@ -21,6 +22,7 @@ import {
   switchLocalePath,
   type Locale,
 } from "@/lib/i18n";
+import { siteConfig } from "@/lib/seo/site";
 
 function navItemsFor(locale: Locale) {
   const t = getDictionary(locale).nav;
@@ -72,7 +74,8 @@ function LanguageSwitcher({
 
   return (
     <div
-      className="fixed right-[4.5rem] top-4 z-[65] rounded-full border border-silver bg-white/70 p-1 shadow-[0_6px_24px_rgba(0,0,0,0.06)] backdrop-blur-lg backdrop-saturate-150 sm:right-5"
+      // Mobile: the language choice lives in the hamburger menu; the slot goes to the call button.
+      className="fixed right-5 top-4 z-[65] hidden rounded-full border border-silver bg-white/70 p-1 shadow-[0_6px_24px_rgba(0,0,0,0.06)] backdrop-blur-lg backdrop-saturate-150 sm:block"
       aria-label={t.language}
       role="group"
     >
@@ -99,6 +102,36 @@ function LanguageSwitcher({
   );
 }
 
+/** Click-to-call: round icon on phones, full number on large screens. */
+function CallButton({ locale }: { locale: Locale }) {
+  const label =
+    locale === "fr"
+      ? `Appeler WebCode Studio au ${siteConfig.phoneDisplay}`
+      : `Call WebCode Studio on ${siteConfig.phoneDisplay}`;
+  const pill =
+    "fixed top-4 z-[65] items-center rounded-full border border-silver bg-white/70 text-ink shadow-[0_6px_24px_rgba(0,0,0,0.06)] backdrop-blur-lg backdrop-saturate-150 transition-colors hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-azure";
+
+  return (
+    <>
+      <a
+        href={`tel:${siteConfig.phone}`}
+        aria-label={label}
+        className={`${pill} right-[4.25rem] flex h-11 w-11 justify-center sm:hidden`}
+      >
+        <Phone size={18} aria-hidden="true" />
+      </a>
+      <a
+        href={`tel:${siteConfig.phone}`}
+        aria-label={label}
+        className={`${pill} right-[7.75rem] hidden h-11 gap-2 px-4 text-sm font-semibold lg:flex`}
+      >
+        <Phone size={16} aria-hidden="true" className="text-azure" />
+        {siteConfig.phoneDisplay}
+      </a>
+    </>
+  );
+}
+
 export function SiteNav() {
   const pathname = usePathname();
   const locale = getLocaleFromPathname(pathname);
@@ -122,6 +155,7 @@ export function SiteNav() {
     <header>
       <SiteBrand locale={locale} />
       <LanguageSwitcher locale={locale} pathname={pathname} />
+      <CallButton locale={locale} />
 
       {/* Desktop / tablet: tubelight pill */}
       <div className="hidden sm:block">

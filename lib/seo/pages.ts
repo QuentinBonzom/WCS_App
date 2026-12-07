@@ -124,9 +124,9 @@ export const seoPages = {
   },
   agenceWebMontbeliard: {
     path: "/agence-web-montbeliard",
-    title: "Agence web à Montbéliard",
+    title: "Agence web à Montbéliard : agence, freelance ou studio ?",
     description:
-      "Agence web à Montbéliard : stratégie, design, développement, SEO local et suivi pour les entreprises du Doubs. Un interlocuteur unique, pas de sous-traitance.",
+      "Agence web à Montbéliard : agence, freelance ou studio indépendant, que choisir ? Un seul interlocuteur, des tarifs affichés dès 690 €, rendez-vous sur place.",
     keywords: [
       ...sharedKeywords,
       "agence web Montbéliard",
@@ -514,10 +514,10 @@ export const pageLastModified: Record<SeoPageKey, string> = {
   blog: "2026-12-04",
   creationSiteInternetMontbeliard: "2026-12-04",
   refonteSiteInternetMontbeliard: "2026-12-04",
-  agenceWebMontbeliard: "2026-12-04",
+  agenceWebMontbeliard: "2026-12-07",
   creationSiteVitrine: "2026-12-04",
   applicationsMetierMontbeliard: "2026-12-04",
-  logicielGestionChantierArtisan: "2026-12-04",
+  logicielGestionChantierArtisan: "2026-12-07",
   tarifs: "2026-12-04",
   creationSiteInternetBelfort: "2026-12-04",
   aPropos: "2026-12-04",

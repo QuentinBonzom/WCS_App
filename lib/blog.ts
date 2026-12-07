@@ -873,10 +873,10 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "gestion-de-chantier-artisan",
     title:
-      "Gestion de chantier artisan : quand Excel et WhatsApp ne suffisent plus",
-    seoTitle: "Gestion de chantier artisan : quand passer à un logiciel",
+      "Logiciel de gestion de chantier pour artisan : logiciel du marché ou sur mesure ?",
+    seoTitle: "Logiciel chantier artisan : du marché ou sur mesure ?",
     description:
-      "Devis, planning des équipes, photos, heures et matériel : les signes qu'un artisan du bâtiment a besoin d'un vrai outil de gestion de chantier, et comment choisir entre logiciel BTP du marché et outil sur mesure.",
+      "Logiciel de chantier du marché ou outil sur mesure ? Le comparatif critère par critère pour artisans du bâtiment : coût, prise en main, mobile, données, évolution.",
     excerpt:
       "Devis éparpillés, planning sur un tableau blanc, photos perdues dans WhatsApp : les signes qu'il est temps de passer à un outil de gestion de chantier, et comment bien choisir.",
     keywords: [
@@ -886,9 +886,11 @@ export const blogPosts: BlogPost[] = [
       "planning chantier",
       "suivi de chantier",
       "logiciel BTP sur mesure",
+      "logiciel chantier artisan comparatif",
     ],
-    category: "Guide",
+    category: "Comparatif",
     datePublished: "2026-11-30",
+    dateModified: "2026-12-07",
     readingMinutes: 6,
     content: [
       {
@@ -962,6 +964,62 @@ export const blogPosts: BlogPost[] = [
       {
         type: "p",
         text: "Dans tous les cas, le bon réflexe est de tester avec vos vrais chantiers avant de vous engager. Si un logiciel du marché fait déjà ce dont vous avez besoin, c'est souvent la solution la plus simple.",
+      },
+      {
+        type: "h2",
+        text: "Le comparatif critère par critère",
+      },
+      {
+        type: "h3",
+        text: "Le coût",
+      },
+      {
+        type: "p",
+        text: "Logiciel du marché : un abonnement mensuel, souvent multiplié par le nombre d'utilisateurs, qui court tant que vous l'utilisez. Sur mesure : un investissement de départ, puis un suivi optionnel. Comparez sur plusieurs années, avec le nombre réel de personnes qui utiliseront l'outil.",
+      },
+      {
+        type: "h3",
+        text: "La mise en route",
+      },
+      {
+        type: "p",
+        text: "Logiciel du marché : disponible tout de suite, mais c'est à vous de vous adapter à sa logique et de le paramétrer. Sur mesure : quelques semaines avant un premier module utilisable, construit autour de votre façon de travailler.",
+      },
+      {
+        type: "h3",
+        text: "La prise en main par les équipes",
+      },
+      {
+        type: "p",
+        text: "Logiciel du marché : beaucoup d'écrans et d'options, prévus pour toutes sortes d'entreprises. Sur mesure : seulement les boutons dont vos compagnons ont besoin sur le chantier, ce qui compte quand l'équipe est peu à l'aise avec l'informatique.",
+      },
+      {
+        type: "h3",
+        text: "Les fonctions propres à votre métier",
+      },
+      {
+        type: "p",
+        text: "Logiciel du marché : il couvre les besoins standards du bâtiment ; un calcul ou une étape spécifique à votre métier n'y a pas toujours sa place. Sur mesure : vos métrés, vos ouvrages et vos règles sont intégrés tels quels.",
+      },
+      {
+        type: "h3",
+        text: "Vos données",
+      },
+      {
+        type: "p",
+        text: "Logiciel du marché : vos données sont chez l'éditeur ; vérifiez comment les récupérer si vous arrêtez l'abonnement. Sur mesure : l'outil et les données vous appartiennent.",
+      },
+      {
+        type: "h3",
+        text: "L'évolution dans le temps",
+      },
+      {
+        type: "p",
+        text: "Logiciel du marché : il évolue selon les choix de l'éditeur, pour l'ensemble de ses clients. Sur mesure : il évolue selon vos besoins, au rythme que vous choisissez.",
+      },
+      {
+        type: "p",
+        text: "En résumé : si votre organisation ressemble à celle prévue par un logiciel existant, commencez par là. Si vous passez votre temps à contourner l'outil, un [logiciel de chantier sur mesure](/logiciel-gestion-chantier-artisan) sera plus rentable à terme. Le [guide des prix d'un logiciel sur mesure](/blog/prix-logiciel-de-gestion-sur-mesure) détaille comment se construit le budget.",
       },
       {
         type: "h2",
@@ -1930,10 +1988,10 @@ const blogPostsEn: BlogPost[] = [
   {
     slug: "gestion-de-chantier-artisan",
     title:
-      "Job-site management for tradespeople: when spreadsheets and group chats stop working",
-    seoTitle: "Job-site management for trades: when to switch to software",
+      "Job-site management software for tradespeople: off-the-shelf or custom?",
+    seoTitle: "Job-site software for trades: off-the-shelf or custom?",
     description:
-      "Quotes, crew scheduling, photos, hours and materials: the signs a construction business needs a real job-site management tool, and how to choose between off-the-shelf software and a custom tool.",
+      "Off-the-shelf job-site software or a custom tool? A criterion-by-criterion comparison for trades businesses: cost, setup, mobile use, data, evolution.",
     excerpt:
       "Scattered quotes, a whiteboard schedule, photos lost in group chats: the signs it is time for a job-site management tool, and how to choose well.",
     keywords: [
@@ -1944,8 +2002,9 @@ const blogPostsEn: BlogPost[] = [
       "job tracking",
       "custom construction software",
     ],
-    category: "Guide",
+    category: "Comparison",
     datePublished: "2026-11-30",
+    dateModified: "2026-12-07",
     readingMinutes: 6,
     content: [
       {
@@ -2019,6 +2078,44 @@ const blogPostsEn: BlogPost[] = [
       {
         type: "p",
         text: "Either way, test with your real jobs before committing. If existing software already does what you need, it is often the simplest choice.",
+      },
+      {
+        type: "h2",
+        text: "The comparison, criterion by criterion",
+      },
+      { type: "h3", text: "Cost" },
+      {
+        type: "p",
+        text: "Off-the-shelf: a monthly subscription, often per user, for as long as you use it. Custom: an upfront investment, then optional support. Compare over several years, with the real number of people who will use the tool.",
+      },
+      { type: "h3", text: "Getting started" },
+      {
+        type: "p",
+        text: "Off-the-shelf: available right away, but you adapt to its logic and configure it. Custom: a few weeks before a first usable module, built around the way you work.",
+      },
+      { type: "h3", text: "Ease of use for crews" },
+      {
+        type: "p",
+        text: "Off-the-shelf: many screens and options, designed for all kinds of businesses. Custom: only the buttons your crews need on site, which matters when the team is not comfortable with computers.",
+      },
+      { type: "h3", text: "Trade-specific features" },
+      {
+        type: "p",
+        text: "Off-the-shelf: covers standard construction needs; a calculation or step specific to your trade does not always fit. Custom: your measurements, items and rules are built in as they are.",
+      },
+      { type: "h3", text: "Your data" },
+      {
+        type: "p",
+        text: "Off-the-shelf: your data sits with the vendor; check how to export it if you cancel. Custom: the tool and the data belong to you.",
+      },
+      { type: "h3", text: "Evolution over time" },
+      {
+        type: "p",
+        text: "Off-the-shelf: it evolves according to the vendor's roadmap, for all its customers. Custom: it evolves according to your needs, at your pace.",
+      },
+      {
+        type: "p",
+        text: "In short: if your organisation looks like the one an existing product expects, start there. If you spend your time working around the tool, [custom job-site software](/logiciel-gestion-chantier-artisan) pays off in the long run. The [custom software pricing guide](/blog/prix-logiciel-de-gestion-sur-mesure) explains how the budget is built.",
       },
       {
         type: "h2",

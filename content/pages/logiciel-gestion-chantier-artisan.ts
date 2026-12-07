@@ -7,6 +7,7 @@ export const logicielGestionChantierArtisanContent: Localized<ServiceLandingCont
       serviceType: "Custom software development",
       jsonLd: {
         keywords: [
+          "logiciel de chantier sur mesure",
           "logiciel gestion de chantier artisan",
           "logiciel de gestion BTP sur mesure",
           "logiciel couvreur",
@@ -21,10 +22,10 @@ export const logicielGestionChantierArtisanContent: Localized<ServiceLandingCont
         ctaTitle: "Parlons de votre outil.",
       },
       eyebrow: "Artisans du bâtiment",
-      titleLines: ["Votre logiciel de chantier,", "fait pour votre entreprise."],
+      titleLines: ["Votre logiciel de chantier", "sur mesure."],
       intro:
-        "Couvreurs, charpentiers, menuisiers, maçons, plombiers, électriciens : WebCode Studio crée des logiciels de gestion de chantier sur mesure pour les artisans du Pays de Montbéliard et du Nord Franche-Comté. Devis, planning des équipes, suivi de chantier avec photos, heures et matériel, facturation : tout est au même endroit, sur ordinateur au bureau et sur téléphone sur le chantier.",
-      primaryKeyword: "logiciel de gestion de chantier pour artisan",
+        "Couvreurs, charpentiers, menuisiers, maçons, plombiers, électriciens : WebCode Studio crée des logiciels de chantier sur mesure pour les artisans du Pays de Montbéliard et du Nord Franche-Comté. Devis, planning des équipes, suivi de chantier avec photos, heures et matériel, facturation : tout est au même endroit, sur ordinateur au bureau et sur téléphone sur le chantier.",
+      primaryKeyword: "logiciel de chantier sur mesure",
       proofPoints: [
         "Un outil construit autour de votre métier et de votre façon de travailler, pas un logiciel BTP générique rempli d'options inutiles.",
         "Pensé pour le terrain : utilisable sur téléphone, en quelques gestes, par des équipes qui n'ont pas le temps de remplir des formulaires.",
@@ -86,9 +87,9 @@ export const logicielGestionChantierArtisanContent: Localized<ServiceLandingCont
         },
         {
           href: "/blog/gestion-de-chantier-artisan",
-          label: "Guide : quand passer à un logiciel de chantier",
+          label: "Comparatif : logiciel du marché ou sur mesure ?",
           description:
-            "Les signes qu'Excel et WhatsApp ne suffisent plus, et comment choisir entre logiciel du marché et outil sur mesure.",
+            "Coût, prise en main, données, évolution : le comparatif critère par critère pour choisir le bon outil.",
         },
         {
           href: "/tarifs",
@@ -214,9 +215,9 @@ export const logicielGestionChantierArtisanContent: Localized<ServiceLandingCont
         },
         {
           href: "/blog/gestion-de-chantier-artisan",
-          label: "Guide: when to switch to job-site software",
+          label: "Comparison: off-the-shelf or custom?",
           description:
-            "The signs spreadsheets and group chats are no longer enough, and how to choose between off-the-shelf and custom.",
+            "Cost, ease of use, data, evolution: a criterion-by-criterion comparison to pick the right tool.",
         },
         {
           href: "/tarifs",
